@@ -1,0 +1,112 @@
+name: VCMI Android Modifier
+
+on:
+  push:
+    branches: [ main, master ]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: vcmi-modifier-android
+  cancel-in-progress: true
+
+jobs:
+  build-android:
+    name: Build Android arm64-v8a with modifier
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        shell: bash
+    env:
+      PRESET: android-conan-ninja-release
+      CONAN_PROFILE: android-64-ndk
+      PREBUILTS: dependencies-android-arm64-v8a
+
+    steps:
+      - name: Checkout patch repository
+        uses: actions/checkout@v4
+        with:
+          path: patches
+          fetch-depth: 0
+
+      - name: Checkout VCMI 1.7.5
+        uses: actions/checkout@v4
+        with:
+          repository: vcmi/vcmi
+          ref: 1.7.5
+          path: vcmi
+          submodules: recursive
+
+      - name: Apply modifier patches
+        run: |
+          cd patches
+          find . -mindepth 1 -maxdepth 1 ! -name .git ! -name .github -exec cp -a {} ../vcmi/ \;
+          cd ../vcmi
+          echo "Patched files:"
+          git status --short | head -50
+
+      - name: Install Conan
+        run: pipx install conan
+
+      - name: Install Conan dependencies
+        working-directory: vcmi
+        run: |
+          mkdir -p "$RUNNER_TEMP/apt-cache"
+          source CI/install_conan_dependencies.sh "$PREBUILTS"
+
+      - name: Install Conan profile
+        working-directory: vcmi
+        run: |
+          conan profile detect
+          conan install . \
+            --output-folder=conan-generated \
+            --build=never \
+            --profile=dependencies/conan_profiles/${CONAN_PROFILE} \
+            --conf="tools.cmake.cmaketoolchain:generator=Ninja" \
+            --profile=dependencies/conan_profiles/base/android-system
+
+      - name: Configure Gradle
+        run: |
+          mkdir -p ~/.gradle
+          echo "android.bundle.enableUncompressedNativeLibs=true" > ~/.gradle/gradle.properties
+
+      - name: Install Java 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Free disk space
+        run: sudo rm -rf /opt/ghc /usr/local/.ghcup /usr/share/dotnet || true
+
+      - name: Configure CMake
+        working-directory: vcmi
+        run: |
+          cmake --preset "$PRESET" \
+            -DANDROID_GRADLE_PROPERTIES="signingConfig=dailySigning"
+
+      - name: Build
+        working-directory: vcmi
+        run: cmake --build --preset "$PRESET"
+
+      - name: Locate APK
+        working-directory: vcmi
+        run: |
+          APK="out/build/${PRESET}/android-build/vcmi-app/build/outputs/apk/release/vcmi-release.apk"
+          test -f "$APK"
+          cp "$APK" "$GITHUB_WORKSPACE/vcmi-modifier-arm64-v8a.apk"
+          ls -lh "$GITHUB_WORKSPACE/vcmi-modifier-arm64-v8a.apk"
+
+      - name: Publish APK to artifacts branch
+        working-directory: patches
+        run: |
+          cp "$GITHUB_WORKSPACE/vcmi-modifier-arm64-v8a.apk" ./vcmi-modifier-arm64-v8a.apk
+          git config user.name "ci-bot"
+          git config user.email "ci@users.noreply.github.com"
+          git checkout --orphan artifacts
+          git rm -rf . > /dev/null 2>&1 || true
+          git add -f vcmi-modifier-arm64-v8a.apk
+          git commit -m "CI: VCMI modifier APK ${GITHUB_SHA}"
+          git push -f origin HEAD:artifacts
