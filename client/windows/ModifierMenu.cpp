@@ -30,7 +30,7 @@ ModifierMenu::ModifierMenu(bool battleMode, BattleID battleId)
 
 	addCallback("commandText", std::function<void(std::string)>([this](const std::string & text) { currentCommand = text; }));
 	addCallback("applyCommand", [this](int) { if(!currentCommand.empty()) sendCommand(currentCommand); });
-	addCallback("closeModifier", [this](int) { ENGINE->windows().popWindows(1); });
+	addCallback("closeModifier", [](int) { ENGINE->windows().popWindows(1); });
 
 	addCallback("openHero", [this](int) { openTab(0); });
 	addCallback("openArmy", [this](int) { openTab(1); });
