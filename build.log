@@ -1,0 +1,1449 @@
+CMake: cmake version 3.31.6
+Preset CMake variables:
+
+  ANDROIDDEPLOYQT_OPTIONS="--aab"
+  CMAKE_BUILD_TYPE="RelWithDebInfo"
+  CMAKE_INSTALL_PREFIX="/home/runner/work/vcmi-modifier-patches/vcmi-modifier-patches/vcmi/out/install/android-conan-ninja-release"
+  CMAKE_TOOLCHAIN_FILE="/home/runner/work/vcmi-modifier-patches/vcmi-modifier-patches/vcmi/conan-generated/conan_toolchain.cmake"
+  ENABLE_GOLDMASTER=""
+  ENABLE_PCH="OFF"
+  ENABLE_STRICT_COMPILATION="ON"
+  ENABLE_TEST="OFF"
+  FORCE_BUNDLED_FL="OFF"
+  PACKAGE_FILE_NAME=""
+  PACKAGE_NAME_SUFFIX=""
+
+-- Using Conan toolchain: /home/runner/work/vcmi-modifier-patches/vcmi-modifier-patches/vcmi/conan-generated/conan_toolchain.cmake
+-- Conan toolchain: Setting Android platform: android-21
+-- Conan toolchain: Setting Android stl: c++_shared
+-- Conan toolchain: Setting Android abi: arm64-v8a
+-- Conan toolchain: C++ Standard 20 with extensions OFF
+-- The C compiler identification is Clang 21.0.0
+-- The CXX compiler identification is Clang 21.0.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /home/runner/.conan2/p/andro9c0a9d0845952/p/bin/toolchains/llvm/prebuilt/linux-x86_64/bin/clang - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /home/runner/.conan2/p/andro9c0a9d0845952/p/bin/toolchains/llvm/prebuilt/linux-x86_64/bin/clang++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- -- -- Start of VCMI build debug information
+-- CMAKE_VERSION: 3.31.6
+-- CMAKE_BUILD_TYPE: RelWithDebInfo
+-- CMAKE_BINARY_DIR: /home/runner/work/vcmi-modifier-patches/vcmi-modifier-patches/vcmi/out/build/android-conan-ninja-release
+-- CMAKE_SOURCE_DIR: /home/runner/work/vcmi-modifier-patches/vcmi-modifier-patches/vcmi
+-- CMAKE_MODULE_PATH: /home/runner/work/vcmi-modifier-patches/vcmi-modifier-patches/vcmi/cmake_modules/home/runner/work/vcmi-modifier-patches/vcmi-modifier-patches/vcmi/CI
+-- CMAKE_COMMAND: /opt/pipx/venvs/cmake/lib/python3.14/site-packages/cmake/data/bin/cmake
+-- CMAKE_ROOT: /opt/pipx/venvs/cmake/lib/python3.14/site-packages/cmake/data/share/cmake-3.31
+-- UNIX: 1 - WIN32:  - APPLE: 
+-- MINGW:  - CYGWIN:  - MSVC: 
+-- CMAKE_CXX_COMPILER_ID: Clang
+-- CMAKE_CXX_COMPILER_VERSION: 21.0.0
+-- CMAKE_C_COMPILER: /home/runner/.conan2/p/andro9c0a9d0845952/p/bin/toolchains/llvm/prebuilt/linux-x86_64/bin/clang
+-- CMAKE_CXX_COMPILER: /home/runner/.conan2/p/andro9c0a9d0845952/p/bin/toolchains/llvm/prebuilt/linux-x86_64/bin/clang++
+-- CMAKE_SYSTEM: Android-1
+-- CMAKE_SYSTEM_NAME: Android
+-- CMAKE_SYSTEM_VERSION: 1
+-- CMAKE_SYSTEM_PROCESSOR: aarch64
+-- -- -- End of VCMI build debug information
+-- Conan: Component target declared 'Boost::diagnostic_definitions'
+-- Conan: Component target declared 'Boost::disable_autolinking'
+-- Conan: Component target declared 'Boost::dynamic_linking'
+-- Conan: Component target declared 'boost::process'
+-- Conan: Component target declared 'Boost::headers'
+-- Conan: Component target declared 'Boost::boost'
+-- Conan: Component target declared 'boost::_libboost'
+-- Conan: Component target declared 'Boost::atomic'
+-- Conan: Component target declared 'Boost::container'
+-- Conan: Component target declared 'Boost::date_time'
+-- Conan: Component target declared 'Boost::exception'
+-- Conan: Component target declared 'Boost::program_options'
+-- Conan: Component target declared 'Boost::regex'
+-- Conan: Component target declared 'Boost::system'
+-- Conan: Component target declared 'Boost::chrono'
+-- Conan: Component target declared 'Boost::filesystem'
+-- Conan: Component target declared 'Boost::random'
+-- Conan: Component target declared 'Boost::iostreams'
+-- Conan: Component target declared 'Boost::thread'
+-- Conan: Component target declared 'Boost::locale'
+-- Conan: Target declared 'boost::boost'
+-- Conan: Target declared 'Iconv::Iconv'
+-- Conan: Target declared 'BZip2::BZip2'
+-- Conan: Including build module from '/home/runner/.conan2/p/bzip2ae8b7c1ef180b/p/lib/cmake/conan-official-bzip2-variables.cmake'
+-- Conan: Target declared 'ZLIB::ZLIB'
+-- Conan: Target declared 'minizip::minizip'
+-- Conan: Component target declared 'ffmpeg::avutil'
+-- Conan: Component target declared 'ffmpeg::swscale'
+-- Conan: Component target declared 'ffmpeg::swresample'
+-- Conan: Component target declared 'ffmpeg::avcodec'
+-- Conan: Component target declared 'ffmpeg::avformat'
+-- Conan: Target declared 'ffmpeg::ffmpeg'
+-- Conan: Target declared 'LibLZMA::LibLZMA'
+-- Conan: Including build module from '/home/runner/.conan2/p/xz_ut6b6811a426591/p/lib/cmake/conan-official-xz_utils-variables.cmake'
+-- Conan: Component target declared 'Opus::opus'
+-- Conan: Target declared 'dav1d::dav1d'
+-- Conan: Component target declared 'SDL2::SDL2'
+-- Conan: Component target declared 'SDL2::SDL2main'
+-- Conan: Component target declared 'SDL2_image::SDL2_image'
+-- Conan: Target declared 'PNG::PNG'
+-- Conan: Target declared 'SDL2_mixer::SDL2_mixer'
+-- Conan: Component target declared 'FLAC::FLAC'
+-- Conan: Component target declared 'FLAC::FLAC++'
+-- Conan: Target declared 'flac::flac'
+-- Conan: Component target declared 'Ogg::ogg'
+-- Conan: Component target declared 'MPG123::libmpg123'
+-- Conan: Component target declared 'MPG123::libout123'
+-- Conan: Component target declared 'MPG123::libsyn123'
+-- Conan: Target declared 'mpg123::mpg123'
+-- Conan: Component target declared 'opusfile::libopusfile'
+-- Conan: Component target declared 'opusfile::opusurl'
+-- Conan: Target declared 'opusfile::opusfile'
+-- Conan: Component target declared 'SDL2_ttf::SDL2_ttf-static'
+-- Conan: Target declared 'sdl_ttf::sdl_ttf'
+-- Conan: Target declared 'Freetype::Freetype'
+-- Conan: Component target declared 'brotli::brotlicommon'
+-- Conan: Component target declared 'brotli::brotlidec'
+-- Conan: Component target declared 'brotli::brotlienc'
+-- Conan: Target declared 'brotli::brotli'
+-- Conan: Including build module from '/home/runner/.conan2/p/freeta2f22312f2695/p/lib/cmake/conan-official-freetype-variables.cmake'
+-- Conan: Target declared 'libsquish::libsquish'
+-- Conan: Component target declared 'Qt5::Core'
+-- Conan: Component target declared 'Qt5::LinguistTools'
+-- Conan: Component target declared 'Qt5::Gui'
+-- Conan: Component target declared 'Qt5::QSQLiteDriverPlugin'
+-- Conan: Component target declared 'Qt5::Network'
+-- Conan: Component target declared 'Qt5::Sql'
+-- Conan: Component target declared 'Qt5::Test'
+-- Conan: Component target declared 'Qt5::Concurrent'
+-- Conan: Component target declared 'Qt5::Xml'
+-- Conan: Component target declared 'Qt5::QSvgIconPlugin'
+-- Conan: Component target declared 'Qt5::QSvgPlugin'
+-- Conan: Component target declared 'Qt5::AndroidExtras'
+-- Conan: Component target declared 'Qt5::EventDispatcherSupport'
+-- Conan: Component target declared 'Qt5::FontDatabaseSupport'
+-- Conan: Component target declared 'Qt5::ThemeSupport'
+-- Conan: Component target declared 'Qt5::AccessibilitySupport'
+-- Conan: Component target declared 'Qt5::Widgets'
+-- Conan: Component target declared 'Qt5::EglSupport'
+-- Conan: Component target declared 'Qt5::OpenGL'
+-- Conan: Component target declared 'Qt5::OpenGLExtensions'
+-- Conan: Component target declared 'Qt5::Svg'
+-- Conan: Component target declared 'Qt5::PrintSupport'
+-- Conan: Component target declared 'Qt5::QAndroidIntegrationPlugin'
+-- Conan: Component target declared 'Qt5::UiPlugin'
+-- Conan: Component target declared 'Qt5::Help'
+-- Conan: Component target declared 'Qt5::UiTools'
+-- Conan: Target declared 'qt::qt'
+-- Conan: Component target declared 'OpenSSL::Crypto'
+-- Conan: Component target declared 'OpenSSL::SSL'
+-- Conan: Target declared 'openssl::openssl'
+-- Conan: Including build module from '/home/runner/.conan2/p/opens9b09cc441f340/p/lib/cmake/conan-official-openssl-variables.cmake'
+-- Conan: Target declared 'opengl::opengl'
+-- Conan: Including build module from '/home/runner/.conan2/p/qt028bae3d886f2/p/lib/cmake/Qt5Core/conan_qt_core_extras.cmake'
+-- Conan: Including build module from '/home/runner/.conan2/p/qt028bae3d886f2/p/lib/cmake/Qt5Core/conan_qt_qt5_coreprivate.cmake'
+-- Conan: Including build module from '/home/runner/.conan2/p/qt028bae3d886f2/p/lib/cmake/Qt5Core/Qt5CoreMacros.cmake'
+-- Conan: Including build module from '/home/runner/.conan2/p/qt028bae3d886f2/p/lib/cmake/Qt5Gui/conan_qt_qt5_guiprivate.cmake'
+-- Conan: Including build module from '/home/runner/.conan2/p/qt028bae3d886f2/p/lib/cmake/Qt5Widgets/conan_qt_qt5_widgetsprivate.cmake'
+-- Conan: Including build module from '/home/runner/.conan2/p/qt028bae3d886f2/p/lib/cmake/Qt5Widgets/Qt5WidgetsMacros.cmake'
+-- Conan: Including build module from '/home/runner/.conan2/p/qt028bae3d886f2/p/lib/cmake/Qt5LinguistTools/Qt5LinguistToolsMacros.cmake'
+-- Conan: Including build module from '/home/runner/.conan2/p/qt028bae3d886f2/p/lib/cmake/Qt5Core/conan_qt_core_extras.cmake'
+-- Conan: Including build module from '/home/runner/.conan2/p/qt028bae3d886f2/p/lib/cmake/Qt5Core/conan_qt_qt5_coreprivate.cmake'
+-- Conan: Including build module from '/home/runner/.conan2/p/qt028bae3d886f2/p/lib/cmake/Qt5Core/Qt5CoreMacros.cmake'
+-- Conan: Including build module from '/home/runner/.conan2/p/qt028bae3d886f2/p/lib/cmake/Qt5Gui/conan_qt_qt5_guiprivate.cmake'
+-- Conan: Including build module from '/home/runner/.conan2/p/qt028bae3d886f2/p/lib/cmake/Qt5Widgets/conan_qt_qt5_widgetsprivate.cmake'
+-- Conan: Including build module from '/home/runner/.conan2/p/qt028bae3d886f2/p/lib/cmake/Qt5Widgets/Qt5WidgetsMacros.cmake'
+-- Conan: Including build module from '/home/runner/.conan2/p/qt028bae3d886f2/p/lib/cmake/Qt5LinguistTools/Qt5LinguistToolsMacros.cmake'
+-- Conan: Including build module from '/home/runner/.conan2/p/qt028bae3d886f2/p/lib/cmake/Qt5Core/conan_qt_core_extras.cmake'
+-- Conan: Including build module from '/home/runner/.conan2/p/qt028bae3d886f2/p/lib/cmake/Qt5Core/conan_qt_qt5_coreprivate.cmake'
+-- Conan: Including build module from '/home/runner/.conan2/p/qt028bae3d886f2/p/lib/cmake/Qt5Core/Qt5CoreMacros.cmake'
+-- Conan: Including build module from '/home/runner/.conan2/p/qt028bae3d886f2/p/lib/cmake/Qt5Gui/conan_qt_qt5_guiprivate.cmake'
+-- Conan: Including build module from '/home/runner/.conan2/p/qt028bae3d886f2/p/lib/cmake/Qt5Widgets/conan_qt_qt5_widgetsprivate.cmake'
+-- Conan: Including build module from '/home/runner/.conan2/p/qt028bae3d886f2/p/lib/cmake/Qt5Widgets/Qt5WidgetsMacros.cmake'
+-- Conan: Including build module from '/home/runner/.conan2/p/qt028bae3d886f2/p/lib/cmake/Qt5LinguistTools/Qt5LinguistToolsMacros.cmake'
+-- Conan: Component target declared 'TBB::tbb'
+-- Conan: Target declared 'onetbb::onetbb'
+-- Could NOT find fuzzylite (missing: fuzzylite_LIBRARIES fuzzylite_INCLUDE_DIRS) 
+=====================================
+fuzzylite v7.0.0
+
+FL_USE_FLOAT=OFF
+FL_BACKTRACE=OFF
+FL_LIBS=
+FL_BUILD_TESTS=OFF
+FL_BUILD_COVERAGE=OFF
+
+CMAKE_GENERATOR=Ninja
+CMAKE_CXX_STANDARD=20
+CMAKE_GENERATOR_PLATFORM=
+CMAKE_BUILD_TYPE=RelWithDebInfo
+CMAKE_CXX_COMPILER_ID=Clang
+CMAKE_CXX_COMPILER_VERSION=21.0.0
+CMAKE_COMPILE_WARNING_AS_ERROR=
+CMAKE_CXX_FLAGS=-g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -Wall -Wextra -Wpointer-arith -Wuninitialized -Wmismatched-tags -Wno-unused-parameter -Wno-switch -Wno-reorder -Wno-sign-compare -Wno-varargs -Werror -Wno-error=array-bounds
+CMAKE_OSX_DEPLOYMENT_TARGET=
+CMAKE_EXPORT_COMPILE_COMMANDS=ON
+CMAKE_INSTALL_PREFIX=/home/runner/work/vcmi-modifier-patches/vcmi-modifier-patches/vcmi/out/install/android-conan-ninja-release
+CMAKE_INSTALL_INCLUDEDIR=include
+CMAKE_INSTALL_LIBDIR=lib
+CMAKE_INSTALL_BINDIR=bin
+CMAKE_INSTALL_DATAROOTDIR=share
+COMPILE_DEFINITIONS:
+-- Defined: VCMI_VERSION_MAJOR=1
+-- Defined: VCMI_VERSION_MINOR=7
+-- Defined: VCMI_VERSION_PATCH=5
+-- Defined: VCMI_VERSION_STRING="1.7.5"
+-- Defined: ENABLE_LAUNCHER
+-- Defined: ENABLE_SINGLE_APP_BUILD
+-- Defined: ENABLE_NULLKILLER_AI
+-- Defined: ENABLE_NULLKILLER2_AI
+-- Defined: ENABLE_STUPID_AI
+-- Defined: ENABLE_BATTLE_AI
+-- Defined: ENABLE_MMAI
+-- Defined: ENABLE_QT_TRANSLATIONS
+=====================================
+
+-- Conan: Target declared 'onnxruntime::onnxruntime'
+-- Conan: Component target declared 'onnx_proto'
+-- Conan: Component target declared 'onnx'
+-- Conan: Target declared 'onnx::onnx'
+-- Conan: Component target declared 'protobuf::libprotobuf'
+-- Conan: Component target declared 'protobuf::libprotoc'
+-- Conan: Target declared 'protobuf::protobuf'
+-- Conan: Including build module from '/home/runner/.conan2/p/protof825fbee27d62/p/lib/cmake/protobuf/protobuf-generate.cmake'
+-- Conan: Including build module from '/home/runner/.conan2/p/protof825fbee27d62/p/lib/cmake/protobuf/protobuf-module.cmake'
+-- Conan: Including build module from '/home/runner/.conan2/p/protof825fbee27d62/p/lib/cmake/protobuf/protobuf-options.cmake'
+-- Conan: Including build module from '/home/runner/.conan2/p/protof825fbee27d62/p/lib/cmake/protobuf/protobuf-conan-protoc-target.cmake'
+-- Conan: Component target declared 'date::date-tz'
+-- Conan: Target declared 'date::date'
+-- Conan: Target declared 're2::re2'
+-- Conan: Component target declared 'absl::config'
+-- Conan: Component target declared 'absl::pretty_function'
+-- Conan: Component target declared 'absl::civil_time'
+-- Conan: Component target declared 'absl::time_zone'
+-- Conan: Component target declared 'absl::errno_saver'
+-- Conan: Component target declared 'absl::no_destructor'
+-- Conan: Component target declared 'absl::dynamic_annotations'
+-- Conan: Component target declared 'absl::core_headers'
+-- Conan: Component target declared 'absl::fast_type_id'
+-- Conan: Component target declared 'absl::algorithm'
+-- Conan: Component target declared 'absl::hashtable_debug_hooks'
+-- Conan: Component target declared 'absl::node_slot_policy'
+-- Conan: Component target declared 'absl::non_temporal_arm_intrinsics'
+-- Conan: Component target declared 'absl::log_internal_voidify'
+-- Conan: Component target declared 'absl::numeric_representation'
+-- Conan: Component target declared 'absl::random_seed_gen_exception'
+-- Conan: Component target declared 'absl::random_internal_traits'
+-- Conan: Component target declared 'absl::random_internal_fast_uniform_bits'
+-- Conan: Component target declared 'absl::random_internal_platform'
+-- Conan: Component target declared 'absl::has_ostream_operator'
+-- Conan: Component target declared 'absl::cordz_update_tracker'
+-- Conan: Component target declared 'absl::if_constexpr'
+-- Conan: Component target declared 'absl::atomic_hook'
+-- Conan: Component target declared 'absl::log_severity'
+-- Conan: Component target declared 'absl::strerror'
+-- Conan: Component target declared 'absl::prefetch'
+-- Conan: Component target declared 'absl::hashtable_debug'
+-- Conan: Component target declared 'absl::non_temporal_memcpy'
+-- Conan: Component target declared 'absl::leak_check'
+-- Conan: Component target declared 'absl::flags_commandlineflag_internal'
+-- Conan: Component target declared 'absl::log_internal_config'
+-- Conan: Component target declared 'absl::log_internal_nullguard'
+-- Conan: Component target declared 'absl::type_traits'
+-- Conan: Component target declared 'absl::bits'
+-- Conan: Component target declared 'absl::exponential_biased'
+-- Conan: Component target declared 'absl::random_internal_randen_slow'
+-- Conan: Component target declared 'absl::random_internal_randen_hwaes_impl'
+-- Conan: Component target declared 'absl::nullability'
+-- Conan: Component target declared 'absl::raw_logging_internal'
+-- Conan: Component target declared 'absl::base_internal'
+-- Conan: Component target declared 'absl::container_common'
+-- Conan: Component target declared 'absl::meta'
+-- Conan: Component target declared 'absl::int128'
+-- Conan: Component target declared 'absl::periodic_sampler'
+-- Conan: Component target declared 'absl::random_internal_fastmath'
+-- Conan: Component target declared 'absl::random_internal_randen_hwaes'
+-- Conan: Component target declared 'absl::random_internal_uniform_helper'
+-- Conan: Component target declared 'absl::compare'
+-- Conan: Component target declared 'absl::spinlock_wait'
+-- Conan: Component target declared 'absl::throw_delegate'
+-- Conan: Component target declared 'absl::scoped_set_env'
+-- Conan: Component target declared 'absl::algorithm_container'
+-- Conan: Component target declared 'absl::common_policy_traits'
+-- Conan: Component target declared 'absl::debugging_internal'
+-- Conan: Component target declared 'absl::overload'
+-- Conan: Component target declared 'absl::memory'
+-- Conan: Component target declared 'absl::numeric'
+-- Conan: Component target declared 'absl::random_internal_iostream_state_saver'
+-- Conan: Component target declared 'absl::random_internal_generate_real'
+-- Conan: Component target declared 'absl::random_internal_wide_multiply'
+-- Conan: Component target declared 'absl::random_internal_randen'
+-- Conan: Component target declared 'absl::cordz_functions'
+-- Conan: Component target declared 'absl::bad_any_cast_impl'
+-- Conan: Component target declared 'absl::bad_optional_access'
+-- Conan: Component target declared 'absl::bad_variant_access'
+-- Conan: Component target declared 'absl::utility'
+-- Conan: Component target declared 'absl::base'
+-- Conan: Component target declared 'absl::cleanup_internal'
+-- Conan: Component target declared 'absl::compressed_tuple'
+-- Conan: Component target declared 'absl::container_memory'
+-- Conan: Component target declared 'absl::hash_policy_traits'
+-- Conan: Component target declared 'absl::stacktrace'
+-- Conan: Component target declared 'absl::any_invocable'
+-- Conan: Component target declared 'absl::random_internal_distribution_caller'
+-- Conan: Component target declared 'absl::random_internal_pcg_engine'
+-- Conan: Component target declared 'absl::bad_any_cast'
+-- Conan: Component target declared 'absl::span'
+-- Conan: Component target declared 'absl::optional'
+-- Conan: Component target declared 'absl::variant'
+-- Conan: Component target declared 'absl::malloc_internal'
+-- Conan: Component target declared 'absl::endian'
+-- Conan: Component target declared 'absl::cleanup'
+-- Conan: Component target declared 'absl::fixed_array'
+-- Conan: Component target declared 'absl::inlined_vector_internal'
+-- Conan: Component target declared 'absl::crc_cpu_detect'
+-- Conan: Component target declared 'absl::demangle_internal'
+-- Conan: Component target declared 'absl::debugging'
+-- Conan: Component target declared 'absl::bind_front'
+-- Conan: Component target declared 'absl::function_ref'
+-- Conan: Component target declared 'absl::log_internal_conditions'
+-- Conan: Component target declared 'absl::random_bit_gen_ref'
+-- Conan: Component target declared 'absl::random_internal_mock_helpers'
+-- Conan: Component target declared 'absl::string_view'
+-- Conan: Component target declared 'absl::any'
+-- Conan: Component target declared 'absl::inlined_vector'
+-- Conan: Component target declared 'absl::crc_internal'
+-- Conan: Component target declared 'absl::city'
+-- Conan: Component target declared 'absl::low_level_hash'
+-- Conan: Component target declared 'absl::random_internal_randen_engine'
+-- Conan: Component target declared 'absl::charset'
+-- Conan: Component target declared 'absl::strings_internal'
+-- Conan: Component target declared 'absl::graphcycles_internal'
+-- Conan: Component target declared 'absl::strings'
+-- Conan: Component target declared 'absl::layout'
+-- Conan: Component target declared 'absl::symbolize'
+-- Conan: Component target declared 'absl::flags_path_util'
+-- Conan: Component target declared 'absl::flags_commandlineflag'
+-- Conan: Component target declared 'absl::hash'
+-- Conan: Component target declared 'absl::log_internal_proto'
+-- Conan: Component target declared 'absl::log_internal_nullstream'
+-- Conan: Component target declared 'absl::log_internal_append_truncated'
+-- Conan: Component target declared 'absl::log_internal_fnmatch'
+-- Conan: Component target declared 'absl::random_distributions'
+-- Conan: Component target declared 'absl::random_internal_seed_material'
+-- Conan: Component target declared 'absl::str_format_internal'
+-- Conan: Component target declared 'absl::time'
+-- Conan: Component target declared 'absl::examine_stack'
+-- Conan: Component target declared 'absl::flags_private_handle_accessor'
+-- Conan: Component target declared 'absl::log_internal_globals'
+-- Conan: Component target declared 'absl::log_entry'
+-- Conan: Component target declared 'absl::random_internal_pool_urbg'
+-- Conan: Component target declared 'absl::random_internal_salted_seed_seq'
+-- Conan: Component target declared 'absl::str_format'
+-- Conan: Component target declared 'absl::kernel_timeout_internal'
+-- Conan: Component target declared 'absl::crc32c'
+-- Conan: Component target declared 'absl::failure_signal_handler'
+-- Conan: Component target declared 'absl::flags_marshalling'
+-- Conan: Component target declared 'absl::log_internal_format'
+-- Conan: Component target declared 'absl::log_sink'
+-- Conan: Component target declared 'absl::random_seed_sequences'
+-- Conan: Component target declared 'absl::random_internal_nonsecure_base'
+-- Conan: Component target declared 'absl::random_internal_distribution_test_util'
+-- Conan: Component target declared 'absl::synchronization'
+-- Conan: Component target declared 'absl::crc_cord_state'
+-- Conan: Component target declared 'absl::flags_program_name'
+-- Conan: Component target declared 'absl::vlog_config_internal'
+-- Conan: Component target declared 'absl::sample_recorder'
+-- Conan: Component target declared 'absl::random_random'
+-- Conan: Component target declared 'absl::cordz_statistics'
+-- Conan: Component target declared 'absl::cordz_handle'
+-- Conan: Component target declared 'absl::hashtablez_sampler'
+-- Conan: Component target declared 'absl::flags_config'
+-- Conan: Component target declared 'absl::log_globals'
+-- Conan: Component target declared 'absl::absl_vlog_is_on'
+-- Conan: Component target declared 'absl::cord_internal'
+-- Conan: Component target declared 'absl::raw_hash_set'
+-- Conan: Component target declared 'absl::flags_internal'
+-- Conan: Component target declared 'absl::log_internal_log_sink_set'
+-- Conan: Component target declared 'absl::log_initialize'
+-- Conan: Component target declared 'absl::vlog_is_on'
+-- Conan: Component target declared 'absl::cordz_info'
+-- Conan: Component target declared 'absl::raw_hash_map'
+-- Conan: Component target declared 'absl::log_sink_registry'
+-- Conan: Component target declared 'absl::cordz_sample_token'
+-- Conan: Component target declared 'absl::cordz_update_scope'
+-- Conan: Component target declared 'absl::log_internal_message'
+-- Conan: Component target declared 'absl::cord'
+-- Conan: Component target declared 'absl::btree'
+-- Conan: Component target declared 'absl::hash_function_defaults'
+-- Conan: Component target declared 'absl::log_internal_strip'
+-- Conan: Component target declared 'absl::log_internal_structured'
+-- Conan: Component target declared 'absl::status'
+-- Conan: Component target declared 'absl::flat_hash_map'
+-- Conan: Component target declared 'absl::flat_hash_set'
+-- Conan: Component target declared 'absl::node_hash_map'
+-- Conan: Component target declared 'absl::node_hash_set'
+-- Conan: Component target declared 'absl::log_internal_check_op'
+-- Conan: Component target declared 'absl::log_internal_log_impl'
+-- Conan: Component target declared 'absl::log_structured'
+-- Conan: Component target declared 'absl::statusor'
+-- Conan: Component target declared 'absl::flags_reflection'
+-- Conan: Component target declared 'absl::log_internal_check_impl'
+-- Conan: Component target declared 'absl::absl_log'
+-- Conan: Component target declared 'absl::log'
+-- Conan: Component target declared 'absl::flags'
+-- Conan: Component target declared 'absl::absl_check'
+-- Conan: Component target declared 'absl::check'
+-- Conan: Component target declared 'absl::die_if_null'
+-- Conan: Component target declared 'absl::log_streamer'
+-- Conan: Component target declared 'absl::flags_usage_internal'
+-- Conan: Component target declared 'absl::log_internal_flags'
+-- Conan: Component target declared 'absl::flags_usage'
+-- Conan: Component target declared 'absl::log_flags'
+-- Conan: Component target declared 'absl::flags_parse'
+-- Conan: Target declared 'abseil::abseil'
+-- Conan: Component target declared 'flatbuffers::libflatbuffers'
+-- Conan: Target declared 'flatbuffers::flatbuffers'
+-- Conan: Including build module from '/home/runner/.conan2/p/flatb6348de3971ffe/p/lib/cmake/FlatcTargets.cmake'
+-- Conan: Including build module from '/home/runner/.conan2/p/flatb6348de3971ffe/p/lib/cmake/BuildFlatBuffers.cmake'
+-- Conan: Component target declared 'cpuinfo::cpuinfo'
+-- Conan: Component target declared 'nsync::nsync_c'
+-- Conan: Component target declared 'nsync::nsync_cpp'
+-- Conan: Target declared 'nsync::nsync'
+-- Could NOT find Doxygen (missing: DOXYGEN_EXECUTABLE) 
+-- Found Python: /usr/bin/python3.14 (found version "3.14.4") found components: Interpreter
+-- Checking for module 'liblzma'
+--   Found liblzma, version 5.8.3
+-- Found LZMA: /home/runner/.conan2/p/xz_ut6b6811a426591/p/lib/liblzma.so
+-- Checking compiler flag: -fvisibility=hidden
+-- Checking compiler flag: -fvisibility-inlines-hidden
+-- Looking for __GLIBC__
+-- Looking for __GLIBC__ - not found
+-- Looking for isatty
+-- Looking for isatty - found
+-- Looking for ioctl
+-- Looking for ioctl - not found
+-- Looking for timegm
+-- Looking for timegm - found
+-- Looking for gmtime_r
+-- Looking for gmtime_r - found
+-- Looking for AT_FDCWD
+-- Looking for AT_FDCWD - found
+-- Looking for utimensat
+-- Looking for utimensat - found
+-- Looking for posix_spawnp
+-- Looking for posix_spawnp - not found
+-- Looking for fork
+-- Looking for fork - found
+-- Looking for execvp
+-- Looking for execvp - found
+-- Looking for waitpid
+-- Looking for waitpid - found
+-- Checking compiler builtin: __builtin_bswap16
+-- Checking compiler builtin: __builtin_bswap32
+-- Checking compiler builtin: __builtin_bswap64
+
+Configuration:
+ - Build type: RelWithDebInfo without debug output
+ - Decryption support: enabled
+ - LZMA decompression: enabled
+ - File time precision: nanoseconds
+ - Charset conversion: builtin
+
+-- Configuring done (2.2s)
+-- Generating done (0.2s)
+-- Build files have been written to: /home/runner/work/vcmi-modifier-patches/vcmi-modifier-patches/vcmi/out/build/android-conan-ninja-release
+[1/926] cd /home/runner/work/vcmi-modifier-patches/vcmi-modifier-patches/vcmi/out/build/android-conan-ninja-release && /opt/pipx/venvs/cmake/lib/python3.14/site-packages/cmake/data/bin/cmake -DGIT_SHA1="" -P /home/runner/work/vcmi-modifier-patches/vcmi-modifier-patches/vcmi/cmake_modules/Version.cmake
+-- -- -- Start of Git information
+-- GIT_SHA1: 6901839ae9760dfcd1d5ff2c4aa4ef6968fee752
+-- -- -- End of Git information
+[2/926] Building CXX object AI/FuzzyLite/CMakeFiles/objectTarget.dir/src/activation/First.cpp.o
+[3/926] Building CXX object AI/FuzzyLite/CMakeFiles/objectTarget.dir/src/activation/General.cpp.o
+[4/926] Building CXX object AI/FuzzyLite/CMakeFiles/objectTarget.dir/src/activation/Highest.cpp.o
+[5/926] Building CXX object AI/FuzzyLite/CMakeFiles/objectTarget.dir/src/activation/Last.cpp.o
+[6/926] Building CXX object AI/FuzzyLite/CMakeFiles/objectTarget.dir/src/activation/Proportional.cpp.o
+[7/926] Building CXX object AI/FuzzyLite/CMakeFiles/objectTarget.dir/src/Benchmark.cpp.o
+[8/926] Building CXX object AI/FuzzyLite/CMakeFiles/objectTarget.dir/src/activation/Lowest.cpp.o
+[9/926] Building CXX object AI/FuzzyLite/CMakeFiles/objectTarget.dir/src/activation/Threshold.cpp.o
+[10/926] Building CXX object AI/FuzzyLite/CMakeFiles/objectTarget.dir/src/defuzzifier/Bisector.cpp.o
+[11/926] Building CXX object AI/FuzzyLite/CMakeFiles/objectTarget.dir/src/defuzzifier/IntegralDefuzzifier.cpp.o
+[12/926] Building CXX object AI/FuzzyLite/CMakeFiles/objectTarget.dir/src/defuzzifier/Centroid.cpp.o
+[13/926] Building CXX object AI/FuzzyLite/CMakeFiles/objectTarget.dir/src/defuzzifier/LargestOfMaximum.cpp.o
+[14/926] Building CXX object AI/FuzzyLite/CMakeFiles/objectTarget.dir/src/defuzzifier/MeanOfMaximum.cpp.o
+[15/926] Building CXX object AI/FuzzyLite/CMakeFiles/objectTarget.dir/src/defuzzifier/SmallestOfMaximum.cpp.o
+[16/926] Building CXX object AI/FuzzyLite/CMakeFiles/objectTarget.dir/src/defuzzifier/WeightedAverage.cpp.o
+[17/926] Building CXX object AI/FuzzyLite/CMakeFiles/objectTarget.dir/src/defuzzifier/WeightedDefuzzifier.cpp.o
+[18/926] Building CXX object AI/FuzzyLite/CMakeFiles/objectTarget.dir/src/Console.cpp.o
+[19/926] Building CXX object AI/FuzzyLite/CMakeFiles/objectTarget.dir/src/defuzzifier/WeightedSum.cpp.o
+[20/926] Building CXX object AI/FuzzyLite/CMakeFiles/objectTarget.dir/src/Exception.cpp.o
+[21/926] Building CXX object AI/FuzzyLite/CMakeFiles/objectTarget.dir/src/factory/DefuzzifierFactory.cpp.o
+[22/926] Building CXX object AI/FuzzyLite/CMakeFiles/objectTarget.dir/src/factory/ActivationFactory.cpp.o
+[23/926] Building CXX object AI/FuzzyLite/CMakeFiles/objectTarget.dir/src/factory/FactoryManager.cpp.o
+[24/926] Building CXX object AI/FuzzyLite/CMakeFiles/objectTarget.dir/src/factory/SNormFactory.cpp.o
+[25/926] Building CXX object AI/FuzzyLite/CMakeFiles/objectTarget.dir/src/factory/FunctionFactory.cpp.o
+[26/926] Building CXX object AI/FuzzyLite/CMakeFiles/objectTarget.dir/src/Engine.cpp.o
+[27/926] Building CXX object AI/FuzzyLite/CMakeFiles/objectTarget.dir/src/factory/HedgeFactory.cpp.o
+[28/926] Building CXX object AI/FuzzyLite/CMakeFiles/objectTarget.dir/src/hedge/Any.cpp.o
+[29/926] Building CXX object AI/FuzzyLite/CMakeFiles/objectTarget.dir/src/fuzzylite.cpp.o
+[30/926] Building CXX object AI/FuzzyLite/CMakeFiles/objectTarget.dir/src/hedge/Extremely.cpp.o
+[31/926] Building CXX object AI/FuzzyLite/CMakeFiles/objectTarget.dir/src/factory/TermFactory.cpp.o
+[32/926] Building CXX object AI/FuzzyLite/CMakeFiles/objectTarget.dir/src/factory/TNormFactory.cpp.o
+[33/926] Building CXX object AI/FuzzyLite/CMakeFiles/objectTarget.dir/src/hedge/Seldom.cpp.o
+[34/926] Building CXX object AI/FuzzyLite/CMakeFiles/objectTarget.dir/src/hedge/Not.cpp.o
+[35/926] Building CXX object AI/FuzzyLite/CMakeFiles/objectTarget.dir/src/hedge/HedgeFunction.cpp.o
+[36/926] Building CXX object AI/FuzzyLite/CMakeFiles/objectTarget.dir/src/hedge/Somewhat.cpp.o
+[37/926] Building CXX object AI/FuzzyLite/CMakeFiles/objectTarget.dir/src/hedge/Very.cpp.o
+[38/926] Building CXX object AI/FuzzyLite/CMakeFiles/objectTarget.dir/src/imex/Exporter.cpp.o
+[39/926] Building CXX object AI/FuzzyLite/CMakeFiles/objectTarget.dir/src/imex/FclExporter.cpp.o
+[40/926] Building CXX object AI/FuzzyLite/CMakeFiles/objectTarget.dir/src/imex/CppExporter.cpp.o
+[41/926] Building CXX object AI/FuzzyLite/CMakeFiles/objectTarget.dir/src/imex/FllExporter.cpp.o
+[42/926] Building CXX object AI/FuzzyLite/CMakeFiles/objectTarget.dir/src/imex/FisExporter.cpp.o
+[43/926] Building CXX object AI/FuzzyLite/CMakeFiles/objectTarget.dir/src/imex/FldExporter.cpp.o
+[44/926] Building CXX object AI/FuzzyLite/CMakeFiles/objectTarget.dir/src/imex/Importer.cpp.o
+[45/926] Building CXX object AI/FuzzyLite/CMakeFiles/objectTarget.dir/src/imex/FclImporter.cpp.o
+[46/926] Building CXX object AI/FuzzyLite/CMakeFiles/objectTarget.dir/src/imex/FllImporter.cpp.o
+[47/926] Building CXX object AI/FuzzyLite/CMakeFiles/objectTarget.dir/src/imex/FisImporter.cpp.o
+[48/926] Building CXX object AI/FuzzyLite/CMakeFiles/objectTarget.dir/src/norm/s/BoundedSum.cpp.o
+[49/926] Building CXX object AI/FuzzyLite/CMakeFiles/objectTarget.dir/src/norm/s/AlgebraicSum.cpp.o
+[50/926] Building CXX object AI/FuzzyLite/CMakeFiles/objectTarget.dir/src/imex/RScriptExporter.cpp.o
+[51/926] Building CXX object AI/FuzzyLite/CMakeFiles/objectTarget.dir/src/norm/s/EinsteinSum.cpp.o
+[52/926] Building CXX object AI/FuzzyLite/CMakeFiles/objectTarget.dir/src/norm/s/DrasticSum.cpp.o
+[53/926] Building CXX object AI/FuzzyLite/CMakeFiles/objectTarget.dir/src/imex/JavaExporter.cpp.o
+[54/926] Building CXX object AI/FuzzyLite/CMakeFiles/objectTarget.dir/src/norm/s/HamacherSum.cpp.o
+[55/926] Building CXX object AI/FuzzyLite/CMakeFiles/objectTarget.dir/src/norm/s/Maximum.cpp.o
+[56/926] Building CXX object AI/FuzzyLite/CMakeFiles/objectTarget.dir/src/norm/s/NormalizedSum.cpp.o
+[57/926] Building CXX object AI/FuzzyLite/CMakeFiles/objectTarget.dir/src/norm/s/NilpotentMaximum.cpp.o
+[58/926] Building CXX object AI/FuzzyLite/CMakeFiles/objectTarget.dir/src/norm/t/BoundedDifference.cpp.o
+[59/926] Building CXX object AI/FuzzyLite/CMakeFiles/objectTarget.dir/src/norm/t/DrasticProduct.cpp.o
+[60/926] Building CXX object AI/FuzzyLite/CMakeFiles/objectTarget.dir/src/norm/s/UnboundedSum.cpp.o
+[61/926] Building CXX object AI/FuzzyLite/CMakeFiles/objectTarget.dir/src/norm/t/AlgebraicProduct.cpp.o
+[62/926] Building CXX object AI/FuzzyLite/CMakeFiles/objectTarget.dir/src/norm/s/SNormFunction.cpp.o
+[63/926] Building CXX object AI/FuzzyLite/CMakeFiles/objectTarget.dir/src/norm/t/HamacherProduct.cpp.o
+[64/926] Building CXX object AI/FuzzyLite/CMakeFiles/objectTarget.dir/src/norm/t/Minimum.cpp.o
+[65/926] Building CXX object AI/FuzzyLite/CMakeFiles/objectTarget.dir/src/norm/t/EinsteinProduct.cpp.o
+[66/926] Building CXX object AI/FuzzyLite/CMakeFiles/objectTarget.dir/src/rule/Expression.cpp.o
+[67/926] Building CXX object AI/FuzzyLite/CMakeFiles/objectTarget.dir/src/norm/t/NilpotentMinimum.cpp.o
+[68/926] Building CXX object AI/FuzzyLite/CMakeFiles/objectTarget.dir/src/rule/Consequent.cpp.o
+[69/926] Building CXX object AI/FuzzyLite/CMakeFiles/objectTarget.dir/src/norm/t/TNormFunction.cpp.o
+[70/926] Building CXX object AI/FuzzyLite/CMakeFiles/objectTarget.dir/src/term/Activated.cpp.o
+[71/926] Building CXX object AI/FuzzyLite/CMakeFiles/objectTarget.dir/src/rule/Antecedent.cpp.o
+[72/926] Building CXX object AI/FuzzyLite/CMakeFiles/objectTarget.dir/src/rule/Rule.cpp.o
+[73/926] Building CXX object AI/FuzzyLite/CMakeFiles/objectTarget.dir/src/term/Bell.cpp.o
+[74/926] Building CXX object AI/FuzzyLite/CMakeFiles/objectTarget.dir/src/rule/RuleBlock.cpp.o
+[75/926] Building CXX object AI/FuzzyLite/CMakeFiles/objectTarget.dir/src/term/Binary.cpp.o
+[76/926] Building CXX object AI/FuzzyLite/CMakeFiles/objectTarget.dir/src/term/Constant.cpp.o
+[77/926] Building CXX object AI/FuzzyLite/CMakeFiles/objectTarget.dir/src/term/Aggregated.cpp.o
+[78/926] Building CXX object AI/FuzzyLite/CMakeFiles/objectTarget.dir/src/term/Concave.cpp.o
+[79/926] Building CXX object AI/FuzzyLite/CMakeFiles/objectTarget.dir/src/term/Cosine.cpp.o
+[80/926] Building CXX object AI/FuzzyLite/CMakeFiles/objectTarget.dir/src/term/Linear.cpp.o
+[81/926] Building CXX object AI/FuzzyLite/CMakeFiles/objectTarget.dir/src/term/Discrete.cpp.o
+[82/926] Building CXX object AI/FuzzyLite/CMakeFiles/objectTarget.dir/src/term/GaussianProduct.cpp.o
+[83/926] Building CXX object AI/FuzzyLite/CMakeFiles/objectTarget.dir/src/term/Gaussian.cpp.o
+[84/926] Building CXX object AI/FuzzyLite/CMakeFiles/objectTarget.dir/src/term/PiShape.cpp.o
+[85/926] Building CXX object AI/FuzzyLite/CMakeFiles/objectTarget.dir/src/term/Ramp.cpp.o
+[86/926] Building CXX object AI/FuzzyLite/CMakeFiles/objectTarget.dir/src/term/Function.cpp.o
+[87/926] Building CXX object AI/FuzzyLite/CMakeFiles/objectTarget.dir/src/term/Sigmoid.cpp.o
+[88/926] Building CXX object AI/FuzzyLite/CMakeFiles/objectTarget.dir/src/term/SigmoidProduct.cpp.o
+[89/926] Building CXX object AI/FuzzyLite/CMakeFiles/objectTarget.dir/src/term/Rectangle.cpp.o
+[90/926] Building CXX object AI/FuzzyLite/CMakeFiles/objectTarget.dir/src/term/SigmoidDifference.cpp.o
+[91/926] Building CXX object AI/FuzzyLite/CMakeFiles/objectTarget.dir/src/term/SShape.cpp.o
+[92/926] Building CXX object AI/FuzzyLite/CMakeFiles/objectTarget.dir/src/term/Spike.cpp.o
+[93/926] Building CXX object AI/FuzzyLite/CMakeFiles/objectTarget.dir/src/term/Term.cpp.o
+[94/926] Building CXX object AI/FuzzyLite/CMakeFiles/objectTarget.dir/src/variable/InputVariable.cpp.o
+[95/926] Building CXX object AI/FuzzyLite/CMakeFiles/objectTarget.dir/src/term/Trapezoid.cpp.o
+[96/926] Building CXX object AI/FuzzyLite/CMakeFiles/objectTarget.dir/src/term/Triangle.cpp.o
+[97/926] Building CXX object AI/FuzzyLite/CMakeFiles/objectTarget.dir/src/variable/OutputVariable.cpp.o
+[98/926] Building CXX object AI/FuzzyLite/CMakeFiles/objectTarget.dir/src/term/ZShape.cpp.o
+[99/926] Building CXX object AI/FuzzyLite/CMakeFiles/objectTarget.dir/src/variable/Variable.cpp.o
+[100/926] Linking CXX static library AI/FuzzyLite/bin/libfuzzylite-static.a
+[101/926] Building CXX object lib/CMakeFiles/vcmi.dir/StdInc.cpp.o
+[102/926] Building CXX object lib/CMakeFiles/vcmi.dir/filesystem/CBinaryReader.cpp.o
+[103/926] Building CXX object lib/CMakeFiles/vcmi.dir/filesystem/CFileInputStream.cpp.o
+[104/926] Building CXX object lib/CMakeFiles/vcmi.dir/filesystem/CCompressedStream.cpp.o
+[105/926] Building CXX object lib/CMakeFiles/vcmi.dir/filesystem/AdapterLoaders.cpp.o
+[106/926] Building CXX object lib/CMakeFiles/vcmi.dir/filesystem/CFilesystemLoader.cpp.o
+[107/926] Building CXX object lib/CMakeFiles/vcmi.dir/filesystem/CMemoryBuffer.cpp.o
+[108/926] Building CXX object lib/CMakeFiles/vcmi.dir/filesystem/CMemoryStream.cpp.o
+[109/926] Building CXX object lib/CMakeFiles/vcmi.dir/filesystem/CArchiveLoader.cpp.o
+[110/926] Building CXX object lib/CMakeFiles/vcmi.dir/filesystem/FileInfo.cpp.o
+[111/926] Building CXX object lib/CMakeFiles/vcmi.dir/filesystem/CZipLoader.cpp.o
+[112/926] Building CXX object lib/CMakeFiles/vcmi.dir/filesystem/CZipSaver.cpp.o
+[113/926] Building CXX object lib/CMakeFiles/vcmi.dir/filesystem/MinizipExtensions.cpp.o
+[114/926] Building CXX object lib/CMakeFiles/vcmi.dir/filesystem/ResourcePath.cpp.o
+[115/926] Building CXX object lib/CMakeFiles/vcmi.dir/filesystem/Filesystem.cpp.o
+[116/926] Building CXX object lib/CMakeFiles/vcmi.dir/json/JsonFormatException.cpp.o
+[117/926] Building CXX object lib/CMakeFiles/vcmi.dir/json/JsonNode.cpp.o
+[118/926] Building CXX object lib/CMakeFiles/vcmi.dir/json/JsonParser.cpp.o
+[119/926] Building CXX object lib/CMakeFiles/vcmi.dir/json/JsonWriter.cpp.o
+[120/926] Building CXX object lib/CMakeFiles/vcmi.dir/logging/CBasicLogConfigurator.cpp.o
+[121/926] Building CXX object lib/CMakeFiles/vcmi.dir/json/JsonUtils.cpp.o
+[122/926] Building CXX object lib/CMakeFiles/vcmi.dir/logging/CLogger.cpp.o
+[123/926] Building CXX object lib/CMakeFiles/vcmi.dir/json/JsonValidator.cpp.o
+[124/926] Building CXX object lib/CMakeFiles/vcmi.dir/logging/VisualLogger.cpp.o
+[125/926] Building CXX object lib/CMakeFiles/vcmi.dir/vstd/DateUtils.cpp.o
+[126/926] Building CXX object lib/CMakeFiles/vcmi.dir/texts/TextOperations.cpp.o
+[127/926] Building CXX object lib/CMakeFiles/vcmi.dir/network/NetworkServer.cpp.o
+[128/926] Building CXX object lib/CMakeFiles/vcmi.dir/network/NetworkConnection.cpp.o
+[129/926] Building CXX object lib/CMakeFiles/vcmi.dir/network/NetworkHandler.cpp.o
+[130/926] Building CXX object lib/CMakeFiles/vcmi.dir/vstd/StringUtils.cpp.o
+[131/926] Building CXX object lib/CMakeFiles/vcmi.dir/network/NetworkDiscovery.cpp.o
+[132/926] Building CXX object lib/CMakeFiles/vcmi.dir/CConfigHandler.cpp.o
+[133/926] Building CXX object lib/CMakeFiles/vcmi.dir/CConsoleHandler.cpp.o
+[134/926] Building CXX object lib/CMakeFiles/vcmi.dir/ExceptionsCommon.cpp.o
+[135/926] Building CXX object lib/CMakeFiles/vcmi.dir/CThreadHelper.cpp.o
+[136/926] Building CXX object lib/CMakeFiles/vcmi.dir/VCMIDirs.cpp.o
+[137/926] Building CXX object lib/CMakeFiles/vcmi.dir/battle/AccessibilityInfo.cpp.o
+[138/926] Building CXX object lib/CMakeFiles/vcmi.dir/battle/BattleAttackInfo.cpp.o
+[139/926] Building CXX object lib/CMakeFiles/vcmi.dir/battle/BattleHex.cpp.o
+[140/926] Building CXX object lib/CMakeFiles/vcmi.dir/battle/BattleHexArray.cpp.o
+[141/926] Building CXX object lib/CMakeFiles/vcmi.dir/battle/BattleAction.cpp.o
+[142/926] Building CXX object lib/CMakeFiles/vcmi.dir/battle/BattleLayout.cpp.o
+[143/926] Building CXX object lib/CMakeFiles/vcmi.dir/battle/BattleProxy.cpp.o
+[144/926] Building CXX object lib/CMakeFiles/vcmi.dir/battle/BattleStateInfoForRetreat.cpp.o
+[145/926] Building CXX object lib/CMakeFiles/vcmi.dir/battle/CObstacleInstance.cpp.o
+[146/926] Building CXX object lib/CMakeFiles/vcmi.dir/battle/CBattleInfoEssentials.cpp.o
+[147/926] Building CXX object lib/CMakeFiles/vcmi.dir/battle/BattleInfo.cpp.o
+[148/926] Building CXX object lib/CMakeFiles/vcmi.dir/battle/CPlayerBattleCallback.cpp.o
+[149/926] Building CXX object lib/CMakeFiles/vcmi.dir/battle/CUnitState.cpp.o
+[150/926] Building CXX object lib/CMakeFiles/vcmi.dir/battle/IBattleState.cpp.o
+[151/926] Building CXX object lib/CMakeFiles/vcmi.dir/battle/Destination.cpp.o
+[152/926] Building CXX object lib/CMakeFiles/vcmi.dir/battle/ReachabilityInfo.cpp.o
+[153/926] Building CXX object lib/CMakeFiles/vcmi.dir/battle/CBattleInfoCallback.cpp.o
+[154/926] Building CXX object lib/CMakeFiles/vcmi.dir/battle/SiegeInfo.cpp.o
+[155/926] Building CXX object lib/CMakeFiles/vcmi.dir/battle/DamageCalculator.cpp.o
+[156/926] Building CXX object lib/CMakeFiles/vcmi.dir/battle/SideInBattle.cpp.o
+[157/926] Building CXX object lib/CMakeFiles/vcmi.dir/battle/Unit.cpp.o
+[158/926] Building CXX object lib/CMakeFiles/vcmi.dir/bonuses/BonusEnum.cpp.o
+[159/926] Building CXX object lib/CMakeFiles/vcmi.dir/bonuses/Bonus.cpp.o
+[160/926] Building CXX object lib/CMakeFiles/vcmi.dir/bonuses/BonusCache.cpp.o
+[161/926] Building CXX object lib/CMakeFiles/vcmi.dir/bonuses/BonusList.cpp.o
+[162/926] Building CXX object lib/CMakeFiles/vcmi.dir/bonuses/BonusParameters.cpp.o
+[163/926] Building CXX object lib/CMakeFiles/vcmi.dir/bonuses/BonusSelector.cpp.o
+[164/926] Building CXX object lib/CMakeFiles/vcmi.dir/bonuses/BonusCustomTypes.cpp.o
+[165/926] Building CXX object lib/CMakeFiles/vcmi.dir/bonuses/IBonusBearer.cpp.o
+[166/926] Building CXX object lib/CMakeFiles/vcmi.dir/bonuses/CBonusSystemNode.cpp.o
+[167/926] Building CXX object lib/CMakeFiles/vcmi.dir/callback/CAdventureAI.cpp.o
+[168/926] Building CXX object lib/CMakeFiles/vcmi.dir/bonuses/Propagators.cpp.o
+[169/926] Building CXX object lib/CMakeFiles/vcmi.dir/bonuses/Updaters.cpp.o
+[170/926] Building CXX object lib/CMakeFiles/vcmi.dir/bonuses/Limiters.cpp.o
+[171/926] Building CXX object lib/CMakeFiles/vcmi.dir/callback/CBattleCallback.cpp.o
+[172/926] Building CXX object lib/CMakeFiles/vcmi.dir/callback/CCallback.cpp.o
+[173/926] Building CXX object lib/CMakeFiles/vcmi.dir/callback/CDynLibHandler.cpp.o
+[174/926] Building CXX object lib/CMakeFiles/vcmi.dir/callback/CNonConstInfoCallback.cpp.o
+[175/926] Building CXX object lib/CMakeFiles/vcmi.dir/callback/CGameInfoCallback.cpp.o
+[176/926] Building CXX object lib/CMakeFiles/vcmi.dir/callback/CPlayerSpecificInfoCallback.cpp.o
+[177/926] Building CXX object lib/CMakeFiles/vcmi.dir/callback/MapInfoCallback.cpp.o
+[178/926] Building CXX object lib/CMakeFiles/vcmi.dir/callback/GameRandomizer.cpp.o
+[179/926] Building CXX object lib/CMakeFiles/vcmi.dir/callback/EditorCallback.cpp.o
+[180/926] Building CXX object lib/CMakeFiles/vcmi.dir/campaign/CampaignRegionsHandler.cpp.o
+[181/926] Building CXX object lib/CMakeFiles/vcmi.dir/campaign/CampaignBonus.cpp.o
+[182/926] Building CXX object lib/CMakeFiles/vcmi.dir/constants/IdentifierBase.cpp.o
+[183/926] Building CXX object lib/CMakeFiles/vcmi.dir/campaign/CampaignHandler.cpp.o
+[184/926] Building CXX object lib/CMakeFiles/vcmi.dir/campaign/CampaignRegions.cpp.o
+[185/926] Building CXX object lib/CMakeFiles/vcmi.dir/constants/EntityIdentifiers.cpp.o
+[186/926] Building CXX object lib/CMakeFiles/vcmi.dir/entities/artifact/ArtSlotInfo.cpp.o
+[187/926] Building CXX object lib/CMakeFiles/vcmi.dir/entities/artifact/ArtifactUtils.cpp.o
+[188/926] Building CXX object lib/CMakeFiles/vcmi.dir/campaign/CampaignState.cpp.o
+[189/926] Building CXX object lib/CMakeFiles/vcmi.dir/entities/artifact/CArtifactFittingSet.cpp.o
+[190/926] Building CXX object lib/CMakeFiles/vcmi.dir/entities/artifact/CArtifact.cpp.o
+[191/926] Building CXX object lib/CMakeFiles/vcmi.dir/entities/artifact/CArtifactInstance.cpp.o
+[192/926] Building CXX object lib/CMakeFiles/vcmi.dir/entities/building/CBuilding.cpp.o
+[193/926] Building CXX object lib/CMakeFiles/vcmi.dir/entities/faction/CFaction.cpp.o
+[194/926] Building CXX object lib/CMakeFiles/vcmi.dir/entities/artifact/CArtHandler.cpp.o
+[195/926] Building CXX object lib/CMakeFiles/vcmi.dir/entities/artifact/CArtifactSet.cpp.o
+[196/926] Building CXX object lib/CMakeFiles/vcmi.dir/entities/faction/CTown.cpp.o
+[197/926] Building CXX object lib/CMakeFiles/vcmi.dir/entities/hero/CHero.cpp.o
+[198/926] Building CXX object lib/CMakeFiles/vcmi.dir/entities/hero/CHeroClass.cpp.o
+[199/926] Building CXX object lib/CMakeFiles/vcmi.dir/events/ApplyDamage.cpp.o
+[200/926] Building CXX object lib/CMakeFiles/vcmi.dir/events/GameResumed.cpp.o
+[201/926] Building CXX object lib/CMakeFiles/vcmi.dir/entities/hero/CHeroClassHandler.cpp.o
+[202/926] Building CXX object lib/CMakeFiles/vcmi.dir/entities/ResourceTypeHandler.cpp.o
+[203/926] Building CXX object lib/CMakeFiles/vcmi.dir/events/ObjectVisitStarted.cpp.o
+[204/926] Building CXX object lib/CMakeFiles/vcmi.dir/events/ObjectVisitEnded.cpp.o
+[205/926] Building CXX object lib/CMakeFiles/vcmi.dir/events/PlayerGotTurn.cpp.o
+[206/926] Building CXX object lib/CMakeFiles/vcmi.dir/entities/faction/CTownHandler.cpp.o
+[207/926] Building CXX object lib/CMakeFiles/vcmi.dir/entities/hero/CHeroHandler.cpp.o
+[208/926] Building CXX object lib/CMakeFiles/vcmi.dir/events/TurnStarted.cpp.o
+[209/926] Building CXX object lib/CMakeFiles/vcmi.dir/gameState/HighScore.cpp.o
+[210/926] Building CXX object lib/CMakeFiles/vcmi.dir/json/JsonRandom.cpp.o
+[211/926] Building CXX object lib/CMakeFiles/vcmi.dir/json/JsonBonus.cpp.o
+[212/926] Building CXX object lib/CMakeFiles/vcmi.dir/gameState/InfoAboutArmy.cpp.o
+[213/926] Building CXX object lib/CMakeFiles/vcmi.dir/gameState/QuestInfo.cpp.o
+[214/926] Building CXX object lib/CMakeFiles/vcmi.dir/gameState/CGameStateCampaign.cpp.o
+[215/926] Building CXX object lib/CMakeFiles/vcmi.dir/gameState/GameStatePackVisitor.cpp.o
+[216/926] Building CXX object lib/CMakeFiles/vcmi.dir/gameState/RumorState.cpp.o
+[217/926] Building CXX object lib/CMakeFiles/vcmi.dir/gameState/TavernHeroesPool.cpp.o
+[218/926] Building CXX object lib/CMakeFiles/vcmi.dir/gameState/UpgradeInfo.cpp.o
+[219/926] Building CXX object lib/CMakeFiles/vcmi.dir/mapObjectConstructors/AObjectTypeHandler.cpp.o
+[220/926] Building CXX object lib/CMakeFiles/vcmi.dir/gameState/GameStatistics.cpp.o
+[221/926] Building CXX object lib/CMakeFiles/vcmi.dir/mapObjectConstructors/FlaggableInstanceConstructor.cpp.o
+[222/926] Building CXX object lib/CMakeFiles/vcmi.dir/mapObjectConstructors/CRewardableConstructor.cpp.o
+[223/926] Building CXX object lib/CMakeFiles/vcmi.dir/mapObjectConstructors/CommonConstructors.cpp.o
+[224/926] Building CXX object lib/CMakeFiles/vcmi.dir/mapObjectConstructors/DwellingInstanceConstructor.cpp.o
+[225/926] Building CXX object lib/CMakeFiles/vcmi.dir/mapObjectConstructors/MarketInstanceConstructor.cpp.o
+[226/926] Building CXX object lib/CMakeFiles/vcmi.dir/mapObjectConstructors/ShipyardInstanceConstructor.cpp.o
+[227/926] Building CXX object lib/CMakeFiles/vcmi.dir/mapObjectConstructors/HillFortInstanceConstructor.cpp.o
+[228/926] Building CXX object lib/CMakeFiles/vcmi.dir/mapObjectConstructors/CObjectClassesHandler.cpp.o
+[229/926] Building CXX object lib/CMakeFiles/vcmi.dir/gameState/CGameState.cpp.o
+[230/926] Building CXX object lib/CMakeFiles/vcmi.dir/mapObjects/CGCreature.cpp.o
+[231/926] Building CXX object lib/CMakeFiles/vcmi.dir/mapObjects/CGMarket.cpp.o
+[232/926] Building CXX object lib/CMakeFiles/vcmi.dir/mapObjects/CGDwelling.cpp.o
+[233/926] Building CXX object lib/CMakeFiles/vcmi.dir/mapObjects/CGResource.cpp.o
+[234/926] Building CXX object lib/CMakeFiles/vcmi.dir/mapObjects/CGHeroInstance.cpp.o
+[235/926] Building CXX object lib/CMakeFiles/vcmi.dir/mapObjects/TownBuildingInstance.cpp.o
+[236/926] Building CXX object lib/CMakeFiles/vcmi.dir/mapObjects/CGObjectInstance.cpp.o
+[237/926] Building CXX object lib/CMakeFiles/vcmi.dir/mapObjects/FlaggableMapObject.cpp.o
+[238/926] Building CXX object lib/CMakeFiles/vcmi.dir/mapObjects/CGPandoraBox.cpp.o
+[239/926] Building CXX object lib/CMakeFiles/vcmi.dir/mapObjects/IMarket.cpp.o
+[240/926] Building CXX object lib/CMakeFiles/vcmi.dir/mapObjects/CRewardableObject.cpp.o
+[241/926] Building CXX object lib/CMakeFiles/vcmi.dir/mapObjects/IObjectInterface.cpp.o
+[242/926] Building CXX object lib/CMakeFiles/vcmi.dir/mapObjects/CGTownInstance.cpp.o
+[243/926] Building CXX object lib/CMakeFiles/vcmi.dir/mapObjects/ObjectTemplate.cpp.o
+[244/926] Building CXX object lib/CMakeFiles/vcmi.dir/mapObjects/CQuest.cpp.o
+[245/926] Building CXX object lib/CMakeFiles/vcmi.dir/mapObjects/ObstacleSetHandler.cpp.o
+[246/926] Building CXX object lib/CMakeFiles/vcmi.dir/mapObjects/army/CStackBasicDescriptor.cpp.o
+[247/926] Building CXX object lib/CMakeFiles/vcmi.dir/mapObjects/army/CCommanderInstance.cpp.o
+[248/926] Building CXX object lib/CMakeFiles/vcmi.dir/mapObjects/MiscObjects.cpp.o
+[249/926] Building CXX object lib/CMakeFiles/vcmi.dir/mapObjects/army/CArmedInstance.cpp.o
+[250/926] Building CXX object lib/CMakeFiles/vcmi.dir/mapObjects/army/CCreatureSet.cpp.o
+[251/926] Building CXX object lib/CMakeFiles/vcmi.dir/mapObjects/army/CStackInstance.cpp.o
+[252/926] Building CXX object lib/CMakeFiles/vcmi.dir/mapping/CDrawRoadsOperation.cpp.o
+[253/926] Building CXX object lib/CMakeFiles/vcmi.dir/mapping/CMapEditManager.cpp.o
+[254/926] Building CXX object lib/CMakeFiles/vcmi.dir/mapping/CMapHeader.cpp.o
+[255/926] Building CXX object lib/CMakeFiles/vcmi.dir/mapping/CMapOperation.cpp.o
+[256/926] Building CXX object lib/CMakeFiles/vcmi.dir/mapping/CMapService.cpp.o
+[257/926] Building CXX object lib/CMakeFiles/vcmi.dir/mapping/MapFeaturesH3M.cpp.o
+[258/926] Building CXX object lib/CMakeFiles/vcmi.dir/mapping/CMap.cpp.o
+[259/926] Building CXX object lib/CMakeFiles/vcmi.dir/mapping/MapIdentifiersH3M.cpp.o
+[260/926] Building CXX object lib/CMakeFiles/vcmi.dir/mapping/MapEditUtils.cpp.o
+[261/926] Building CXX object lib/CMakeFiles/vcmi.dir/mapping/CMapInfo.cpp.o
+[262/926] Building CXX object lib/CMakeFiles/vcmi.dir/modding/ActiveModsInSaveList.cpp.o
+[263/926] Building CXX object lib/CMakeFiles/vcmi.dir/mapping/MapReaderH3M.cpp.o
+[264/926] Building CXX object lib/CMakeFiles/vcmi.dir/mapping/MapFormatSettings.cpp.o
+[265/926] Building CXX object lib/CMakeFiles/vcmi.dir/modding/CModVersion.cpp.o
+[266/926] Building CXX object lib/CMakeFiles/vcmi.dir/mapping/ObstacleProxy.cpp.o
+[267/926] Building CXX object lib/CMakeFiles/vcmi.dir/mapping/MapFormatJson.cpp.o
+[268/926] Building CXX object lib/CMakeFiles/vcmi.dir/modding/ContentTypeHandler.cpp.o
+[269/926] Building CXX object lib/CMakeFiles/vcmi.dir/modding/CModHandler.cpp.o
+[270/926] Building CXX object lib/CMakeFiles/vcmi.dir/modding/ModDescription.cpp.o
+[271/926] Building CXX object lib/CMakeFiles/vcmi.dir/modding/ModIncompatibility.cpp.o
+[272/926] Building CXX object lib/CMakeFiles/vcmi.dir/modding/IdentifierStorage.cpp.o
+[273/926] Building CXX object lib/CMakeFiles/vcmi.dir/mapping/MapFormatH3M.cpp.o
+[274/926] Building CXX object lib/CMakeFiles/vcmi.dir/modding/ModUtility.cpp.o
+[275/926] Building CXX object lib/CMakeFiles/vcmi.dir/modding/ModVerificationInfo.cpp.o
+[276/926] Building CXX object lib/CMakeFiles/vcmi.dir/networkPacks/NetPacksLib.cpp.o
+[277/926] Building CXX object lib/CMakeFiles/vcmi.dir/pathfinder/CGPathNode.cpp.o
+[278/926] Building CXX object lib/CMakeFiles/vcmi.dir/pathfinder/CPathfinder.cpp.o
+[279/926] Building CXX object lib/CMakeFiles/vcmi.dir/modding/ModManager.cpp.o
+[280/926] Building CXX object lib/CMakeFiles/vcmi.dir/pathfinder/PathfinderCache.cpp.o
+[281/926] Building CXX object lib/CMakeFiles/vcmi.dir/pathfinder/NodeStorage.cpp.o
+[282/926] Building CXX object lib/CMakeFiles/vcmi.dir/pathfinder/PathfinderOptions.cpp.o
+[283/926] Building CXX object lib/CMakeFiles/vcmi.dir/pathfinder/PathfindingRules.cpp.o
+[284/926] Building CXX object lib/CMakeFiles/vcmi.dir/pathfinder/TurnInfo.cpp.o
+[285/926] Building CXX object lib/CMakeFiles/vcmi.dir/rewardable/Configuration.cpp.o
+[286/926] Building CXX object lib/CMakeFiles/vcmi.dir/rewardable/Limiter.cpp.o
+[287/926] Building CXX object lib/CMakeFiles/vcmi.dir/rmg/RmgArea.cpp.o
+[288/926] Building CXX object lib/CMakeFiles/vcmi.dir/rewardable/Reward.cpp.o
+[289/926] Building CXX object lib/CMakeFiles/vcmi.dir/rewardable/Info.cpp.o
+[290/926] Building CXX object lib/CMakeFiles/vcmi.dir/rewardable/Interface.cpp.o
+[291/926] Building CXX object lib/CMakeFiles/vcmi.dir/rmg/RmgPath.cpp.o
+[292/926] Building CXX object lib/CMakeFiles/vcmi.dir/rmg/RmgObject.cpp.o
+[293/926] Building CXX object lib/CMakeFiles/vcmi.dir/rmg/CMapGenOptions.cpp.o
+[294/926] Building CXX object lib/CMakeFiles/vcmi.dir/rmg/CRmgTemplateStorage.cpp.o
+[295/926] Building CXX object lib/CMakeFiles/vcmi.dir/rmg/CMapGenerator.cpp.o
+[296/926] Building CXX object lib/CMakeFiles/vcmi.dir/rmg/TileInfo.cpp.o
+[297/926] Building CXX object lib/CMakeFiles/vcmi.dir/rmg/CRmgTemplate.cpp.o
+[298/926] Building CXX object lib/CMakeFiles/vcmi.dir/rmg/CRoadRandomizer.cpp.o
+[299/926] Building CXX object lib/CMakeFiles/vcmi.dir/rmg/ObjectInfo.cpp.o
+[300/926] Building CXX object lib/CMakeFiles/vcmi.dir/rmg/Zone.cpp.o
+[301/926] Building CXX object lib/CMakeFiles/vcmi.dir/rmg/Functions.cpp.o
+[302/926] Building CXX object lib/CMakeFiles/vcmi.dir/rmg/CZonePlacer.cpp.o
+[303/926] Building CXX object lib/CMakeFiles/vcmi.dir/rmg/ObjectConfig.cpp.o
+[304/926] Building CXX object lib/CMakeFiles/vcmi.dir/rmg/modificators/Modificator.cpp.o
+[305/926] Building CXX object lib/CMakeFiles/vcmi.dir/rmg/RmgMap.cpp.o
+[306/926] Building CXX object lib/CMakeFiles/vcmi.dir/rmg/PenroseTiling.cpp.o
+[307/926] Building CXX object lib/CMakeFiles/vcmi.dir/rmg/modificators/ObjectManager.cpp.o
+[308/926] Building CXX object lib/CMakeFiles/vcmi.dir/rmg/modificators/RoadPlacer.cpp.o
+[309/926] Building CXX object lib/CMakeFiles/vcmi.dir/rmg/modificators/ObjectDistributor.cpp.o
+[310/926] Building CXX object lib/CMakeFiles/vcmi.dir/rmg/modificators/PrisonHeroPlacer.cpp.o
+[311/926] Building CXX object lib/CMakeFiles/vcmi.dir/rmg/modificators/QuestArtifactPlacer.cpp.o
+[312/926] Building CXX object lib/CMakeFiles/vcmi.dir/rmg/modificators/WaterAdopter.cpp.o
+[313/926] Building CXX object lib/CMakeFiles/vcmi.dir/rmg/modificators/ConnectionsPlacer.cpp.o
+[314/926] Building CXX object lib/CMakeFiles/vcmi.dir/rmg/modificators/MinePlacer.cpp.o
+[315/926] Building CXX object lib/CMakeFiles/vcmi.dir/rmg/modificators/ObjectPlacer.cpp.o
+[316/926] Building CXX object lib/CMakeFiles/vcmi.dir/rmg/modificators/TreasurePlacer.cpp.o
+[317/926] Building CXX object lib/CMakeFiles/vcmi.dir/rmg/modificators/TownPlacer.cpp.o
+[318/926] Building CXX object lib/CMakeFiles/vcmi.dir/rmg/modificators/WaterRoutes.cpp.o
+[319/926] Building CXX object lib/CMakeFiles/vcmi.dir/rmg/modificators/RockFiller.cpp.o
+[320/926] Building CXX object lib/CMakeFiles/vcmi.dir/rmg/modificators/RockPlacer.cpp.o
+[321/926] Building CXX object lib/CMakeFiles/vcmi.dir/rmg/modificators/ObstaclePlacer.cpp.o
+[322/926] Building CXX object lib/CMakeFiles/vcmi.dir/rmg/modificators/WaterProxy.cpp.o
+[323/926] Building CXX object lib/CMakeFiles/vcmi.dir/rmg/MapProxy.cpp.o
+[324/926] Building CXX object lib/CMakeFiles/vcmi.dir/serializer/CMemorySerializer.cpp.o
+[325/926] Building CXX object lib/CMakeFiles/vcmi.dir/rmg/modificators/TerrainPainter.cpp.o
+[326/926] Building CXX object lib/CMakeFiles/vcmi.dir/rmg/modificators/RiverPlacer.cpp.o
+[327/926] Building CXX object lib/CMakeFiles/vcmi.dir/serializer/CLoadFile.cpp.o
+[328/926] Building CXX object lib/CMakeFiles/vcmi.dir/serializer/CSaveFile.cpp.o
+[329/926] Building CXX object lib/CMakeFiles/vcmi.dir/serializer/JsonSerializeFormat.cpp.o
+[330/926] Building CXX object lib/CMakeFiles/vcmi.dir/serializer/GameConnection.cpp.o
+[331/926] Building CXX object lib/CMakeFiles/vcmi.dir/serializer/JsonSerializer.cpp.o
+[332/926] Building CXX object lib/CMakeFiles/vcmi.dir/serializer/JsonDeserializer.cpp.o
+[333/926] Building CXX object lib/CMakeFiles/vcmi.dir/spells/AbilityCaster.cpp.o
+[334/926] Building CXX object lib/CMakeFiles/vcmi.dir/serializer/CTypeList.cpp.o
+[335/926] Building CXX object lib/CMakeFiles/vcmi.dir/serializer/JsonUpdater.cpp.o
+[336/926] Building CXX object lib/CMakeFiles/vcmi.dir/spells/BonusCaster.cpp.o
+[337/926] Building CXX object lib/CMakeFiles/vcmi.dir/spells/ExternalCaster.cpp.o
+[338/926] Building CXX object lib/CMakeFiles/vcmi.dir/spells/BattleSpellMechanics.cpp.o
+[339/926] Building CXX object lib/CMakeFiles/vcmi.dir/spells/ObstacleCasterProxy.cpp.o
+[340/926] Building CXX object lib/CMakeFiles/vcmi.dir/spells/ISpellMechanics.cpp.o
+[341/926] Building CXX object lib/CMakeFiles/vcmi.dir/spells/Problem.cpp.o
+[342/926] Building CXX object lib/CMakeFiles/vcmi.dir/spells/SpellSchoolHandler.cpp.o
+[343/926] Building CXX object lib/CMakeFiles/vcmi.dir/spells/ProxyCaster.cpp.o
+[344/926] Building CXX object lib/CMakeFiles/vcmi.dir/spells/CSpellHandler.cpp.o
+[345/926] Building CXX object lib/CMakeFiles/vcmi.dir/spells/ViewSpellInt.cpp.o
+[346/926] Building CXX object lib/CMakeFiles/vcmi.dir/spells/adventure/AdventureSpellEffect.cpp.o
+[347/926] Building CXX object lib/CMakeFiles/vcmi.dir/spells/TargetCondition.cpp.o
+[348/926] Building CXX object lib/CMakeFiles/vcmi.dir/spells/adventure/AdventureSpellMechanics.cpp.o
+[349/926] Building CXX object lib/CMakeFiles/vcmi.dir/spells/adventure/DimensionDoorEffect.cpp.o
+[350/926] Building CXX object lib/CMakeFiles/vcmi.dir/spells/adventure/RemoveObjectEffect.cpp.o
+[351/926] Building CXX object lib/CMakeFiles/vcmi.dir/spells/adventure/TownPortalEffect.cpp.o
+[352/926] Building CXX object lib/CMakeFiles/vcmi.dir/spells/adventure/SummonBoatEffect.cpp.o
+[353/926] Building CXX object lib/CMakeFiles/vcmi.dir/spells/adventure/ReinforcementsEffect.cpp.o
+[354/926] Building CXX object lib/CMakeFiles/vcmi.dir/spells/adventure/TownRelatedAdventureSpellEffect.cpp.o
+[355/926] Building CXX object lib/CMakeFiles/vcmi.dir/spells/adventure/ViewWorldEffect.cpp.o
+[356/926] Building CXX object lib/CMakeFiles/vcmi.dir/spells/effects/Catapult.cpp.o
+[357/926] Building CXX object lib/CMakeFiles/vcmi.dir/spells/effects/Clone.cpp.o
+[358/926] Building CXX object lib/CMakeFiles/vcmi.dir/spells/effects/Damage.cpp.o
+[359/926] Building CXX object lib/CMakeFiles/vcmi.dir/spells/effects/Dispel.cpp.o
+[360/926] Building CXX object lib/CMakeFiles/vcmi.dir/spells/effects/DemonSummon.cpp.o
+[361/926] Building CXX object lib/CMakeFiles/vcmi.dir/spells/effects/LocationEffect.cpp.o
+[362/926] Building CXX object lib/CMakeFiles/vcmi.dir/spells/effects/Effect.cpp.o
+[363/926] Building CXX object lib/CMakeFiles/vcmi.dir/spells/effects/Effects.cpp.o
+[364/926] Building CXX object lib/CMakeFiles/vcmi.dir/spells/effects/Moat.cpp.o
+[365/926] Building CXX object lib/CMakeFiles/vcmi.dir/spells/effects/Heal.cpp.o
+[366/926] Building CXX object lib/CMakeFiles/vcmi.dir/spells/effects/Obstacle.cpp.o
+[367/926] Building CXX object lib/CMakeFiles/vcmi.dir/spells/effects/Registry.cpp.o
+[368/926] Building CXX object lib/CMakeFiles/vcmi.dir/spells/effects/UnitEffect.cpp.o
+[369/926] Building CXX object lib/CMakeFiles/vcmi.dir/spells/effects/Teleport.cpp.o
+[370/926] Building CXX object lib/CMakeFiles/vcmi.dir/spells/effects/Summon.cpp.o
+[371/926] Building CXX object lib/CMakeFiles/vcmi.dir/spells/effects/RemoveObstacle.cpp.o
+[372/926] Building CXX object lib/CMakeFiles/vcmi.dir/texts/CLegacyConfigParser.cpp.o
+[373/926] Building CXX object lib/CMakeFiles/vcmi.dir/spells/effects/Timed.cpp.o
+[374/926] Building CXX object lib/CMakeFiles/vcmi.dir/spells/effects/Sacrifice.cpp.o
+[375/926] Building CXX object lib/CMakeFiles/vcmi.dir/texts/CGeneralTextHandler.cpp.o
+[376/926] Building CXX object lib/CMakeFiles/vcmi.dir/BasicTypes.cpp.o
+[377/926] Building CXX object lib/CMakeFiles/vcmi.dir/CAndroidVMHelper.cpp.o
+[378/926] Building CXX object lib/CMakeFiles/vcmi.dir/serializer/SerializerReflection.cpp.o
+[379/926] Building CXX object lib/CMakeFiles/vcmi.dir/texts/TextLocalizationContainer.cpp.o
+[380/926] Building CXX object lib/CMakeFiles/vcmi.dir/texts/MetaString.cpp.o
+[381/926] Building CXX object lib/CMakeFiles/vcmi.dir/BattleFieldHandler.cpp.o
+[382/926] Building CXX object lib/CMakeFiles/vcmi.dir/ConditionalWait.cpp.o
+[383/926] Building CXX object lib/CMakeFiles/vcmi.dir/CPlayerState.cpp.o
+[384/926] Building CXX object lib/CMakeFiles/vcmi.dir/CScriptingModule.cpp.o
+[385/926] Building CXX object lib/CMakeFiles/vcmi.dir/CBonusTypeHandler.cpp.o
+[386/926] Building CXX object lib/CMakeFiles/vcmi.dir/CRandomGenerator.cpp.o
+[387/926] Building CXX object lib/CMakeFiles/vcmi.dir/IHandlerBase.cpp.o
+[388/926] Building CXX object lib/CMakeFiles/vcmi.dir/LoadProgress.cpp.o
+[389/926] Building CXX object lib/CMakeFiles/vcmi.dir/CCreatureHandler.cpp.o
+[390/926] Building CXX object lib/CMakeFiles/vcmi.dir/CSkillHandler.cpp.o
+[391/926] Building CXX object lib/CMakeFiles/vcmi.dir/GameSettings.cpp.o
+[392/926] Building CXX object lib/CMakeFiles/vcmi.dir/CStack.cpp.o
+[393/926] Building CXX object lib/CMakeFiles/vcmi.dir/LogicalExpression.cpp.o
+[394/926] Building CXX object lib/CMakeFiles/vcmi.dir/ObstacleHandler.cpp.o
+[395/926] Building CXX object lib/CMakeFiles/vcmi.dir/RiverHandler.cpp.o
+[396/926] Building CXX object lib/CMakeFiles/vcmi.dir/ResourceSet.cpp.o
+[397/926] Building CXX object lib/CMakeFiles/vcmi.dir/ScriptHandler.cpp.o
+[398/926] Building CXX object lib/CMakeFiles/vcmi.dir/RoadHandler.cpp.o
+[399/926] Building CXX object lib/CMakeFiles/vcmi.dir/MapLayerHandler.cpp.o
+[400/926] Building CXX object lib/CMakeFiles/vcmi.dir/StartInfo.cpp.o
+[401/926] Building CXX object lib/CMakeFiles/vcmi.dir/Rect.cpp.o
+[402/926] Building CXX object lib/CMakeFiles/vcmi.dir/TurnTimerInfo.cpp.o
+[403/926] Building CXX object lib/CMakeFiles/vcmi.dir/__/Version.cpp.o
+[404/926] Building CXX object lib/CMakeFiles/vcmi.dir/TerrainHandler.cpp.o
+[405/926] Building CXX object lib/CMakeFiles/vcmi.dir/GameLibrary.cpp.o
+[406/926] Building CXX object AI/Nullkiller2/CMakeFiles/Nullkiller2.dir/Pathfinding/AIPathfinderConfig.cpp.o
+[407/926] Building CXX object AI/Nullkiller2/CMakeFiles/Nullkiller2.dir/Pathfinding/AIPathfinder.cpp.o
+[408/926] Building CXX object AI/Nullkiller2/CMakeFiles/Nullkiller2.dir/Pathfinding/Actors.cpp.o
+[409/926] Building CXX object AI/Nullkiller2/CMakeFiles/Nullkiller2.dir/Pathfinding/Actions/SpecialAction.cpp.o
+[410/926] Building CXX object AI/Nullkiller2/CMakeFiles/Nullkiller2.dir/Pathfinding/Actions/QuestAction.cpp.o
+[411/926] Building CXX object AI/Nullkiller2/CMakeFiles/Nullkiller2.dir/Pathfinding/Actions/BattleAction.cpp.o
+[412/926] Building CXX object AI/Nullkiller2/CMakeFiles/Nullkiller2.dir/Pathfinding/AINodeStorage.cpp.o
+[413/926] Building CXX object AI/Nullkiller2/CMakeFiles/Nullkiller2.dir/Pathfinding/Actions/BoatActions.cpp.o
+[414/926] Building CXX object AI/Nullkiller2/CMakeFiles/Nullkiller2.dir/Pathfinding/Actions/BuyArmyAction.cpp.o
+[415/926] Building CXX object AI/Nullkiller2/CMakeFiles/Nullkiller2.dir/Pathfinding/Actions/TownPortalAction.cpp.o
+[416/926] Building CXX object AI/Nullkiller2/CMakeFiles/Nullkiller2.dir/Pathfinding/Actions/WhirlpoolAction.cpp.o
+[417/926] Building CXX object AI/Nullkiller2/CMakeFiles/Nullkiller2.dir/Pathfinding/Actions/AdventureSpellCastMovementActions.cpp.o
+[418/926] Building CXX object AI/Nullkiller2/CMakeFiles/Nullkiller2.dir/Pathfinding/Rules/AILayerTransitionRule.cpp.o
+[419/926] Building CXX object AI/Nullkiller2/CMakeFiles/Nullkiller2.dir/Pathfinding/Rules/AIMovementToDestinationRule.cpp.o
+[420/926] Building CXX object AI/Nullkiller2/CMakeFiles/Nullkiller2.dir/Pathfinding/Rules/AIPreviousNodeRule.cpp.o
+[421/926] Building CXX object AI/Nullkiller2/CMakeFiles/Nullkiller2.dir/Pathfinding/Rules/AIMovementAfterDestinationRule.cpp.o
+[422/926] Building CXX object AI/Nullkiller2/CMakeFiles/Nullkiller2.dir/Pathfinding/ObjectGraph.cpp.o
+[423/926] Building CXX object AI/Nullkiller2/CMakeFiles/Nullkiller2.dir/Pathfinding/GraphPaths.cpp.o
+[424/926] Building CXX object AI/Nullkiller2/CMakeFiles/Nullkiller2.dir/Pathfinding/ObjectGraphCalculator.cpp.o
+[425/926] Building CXX object AI/Nullkiller2/CMakeFiles/Nullkiller2.dir/AIUtility.cpp.o
+[426/926] Building CXX object AI/Nullkiller2/CMakeFiles/Nullkiller2.dir/Analyzers/ArmyManager.cpp.o
+[427/926] Building CXX object AI/Nullkiller2/CMakeFiles/Nullkiller2.dir/Analyzers/HeroManager.cpp.o
+[428/926] Building CXX object AI/Nullkiller2/CMakeFiles/Nullkiller2.dir/Engine/Settings.cpp.o
+[429/926] Building CXX object AI/Nullkiller2/CMakeFiles/Nullkiller2.dir/Engine/FuzzyHelper.cpp.o
+[430/926] Building CXX object AI/Nullkiller2/CMakeFiles/Nullkiller2.dir/Engine/AIMemory.cpp.o
+[431/926] Building CXX object AI/Nullkiller2/CMakeFiles/Nullkiller2.dir/Engine/FuzzyEngines.cpp.o
+[432/926] Building CXX object AI/Nullkiller2/CMakeFiles/Nullkiller2.dir/Goals/SaveResources.cpp.o
+[433/926] Building CXX object AI/Nullkiller2/CMakeFiles/Nullkiller2.dir/Goals/AbstractGoal.cpp.o
+[434/926] Building CXX object AI/Nullkiller2/CMakeFiles/Nullkiller2.dir/Goals/Composition.cpp.o
+[435/926] Building CXX object AI/Nullkiller2/CMakeFiles/Nullkiller2.dir/Goals/BuildBoat.cpp.o
+[436/926] Building CXX object AI/Nullkiller2/CMakeFiles/Nullkiller2.dir/Goals/BuildThis.cpp.o
+[437/926] Building CXX object AI/Nullkiller2/CMakeFiles/Nullkiller2.dir/Goals/Trade.cpp.o
+[438/926] Building CXX object AI/Nullkiller2/CMakeFiles/Nullkiller2.dir/Goals/DismissHero.cpp.o
+[439/926] Building CXX object AI/Nullkiller2/CMakeFiles/Nullkiller2.dir/Goals/BuyArmy.cpp.o
+[440/926] Building CXX object AI/Nullkiller2/CMakeFiles/Nullkiller2.dir/Goals/AdventureSpellCast.cpp.o
+[441/926] Building CXX object AI/Nullkiller2/CMakeFiles/Nullkiller2.dir/Goals/CaptureObject.cpp.o
+[442/926] Building CXX object AI/Nullkiller2/CMakeFiles/Nullkiller2.dir/Goals/DigAtTile.cpp.o
+[443/926] Building CXX object AI/Nullkiller2/CMakeFiles/Nullkiller2.dir/Goals/RecruitHero.cpp.o
+[444/926] Building CXX object AI/Nullkiller2/CMakeFiles/Nullkiller2.dir/Goals/ExchangeSwapTownHeroes.cpp.o
+[445/926] Building CXX object AI/Nullkiller2/CMakeFiles/Nullkiller2.dir/Goals/ExecuteHeroChain.cpp.o
+[446/926] Building CXX object AI/Nullkiller2/CMakeFiles/Nullkiller2.dir/Goals/ExploreNeighbourTile.cpp.o
+[447/926] Building CXX object AI/Nullkiller2/CMakeFiles/Nullkiller2.dir/Goals/StayAtTown.cpp.o
+[448/926] Building CXX object AI/Nullkiller2/CMakeFiles/Nullkiller2.dir/Goals/CompleteQuest.cpp.o
+[449/926] Building CXX object AI/Nullkiller2/CMakeFiles/Nullkiller2.dir/Markers/HeroExchange.cpp.o
+[450/926] Building CXX object AI/Nullkiller2/CMakeFiles/Nullkiller2.dir/Markers/ArmyUpgrade.cpp.o
+[451/926] Building CXX object AI/Nullkiller2/CMakeFiles/Nullkiller2.dir/Markers/DefendTown.cpp.o
+[452/926] Building CXX object AI/Nullkiller2/CMakeFiles/Nullkiller2.dir/Markers/UnlockCluster.cpp.o
+[453/926] Building CXX object AI/Nullkiller2/CMakeFiles/Nullkiller2.dir/Markers/ExplorationPoint.cpp.o
+[454/926] Building CXX object AI/Nullkiller2/CMakeFiles/Nullkiller2.dir/Engine/DeepDecomposer.cpp.o
+[455/926] Building CXX object AI/Nullkiller2/CMakeFiles/Nullkiller2.dir/Engine/Nullkiller.cpp.o
+[456/926] Building CXX object AI/Nullkiller2/CMakeFiles/Nullkiller2.dir/Engine/ResourceTrader.cpp.o
+[457/926] Building CXX object AI/Nullkiller2/CMakeFiles/Nullkiller2.dir/Engine/PriorityEvaluator.cpp.o
+[458/926] Building CXX object AI/Nullkiller2/CMakeFiles/Nullkiller2.dir/Analyzers/BuildAnalyzer.cpp.o
+[459/926] Building CXX object AI/Nullkiller2/CMakeFiles/Nullkiller2.dir/Analyzers/DangerHitMapAnalyzer.cpp.o
+[460/926] Building CXX object AI/Nullkiller2/CMakeFiles/Nullkiller2.dir/Behaviors/BuyArmyBehavior.cpp.o
+[461/926] Building CXX object AI/Nullkiller2/CMakeFiles/Nullkiller2.dir/Behaviors/RecruitHeroBehavior.cpp.o
+[462/926] Building CXX object AI/Nullkiller2/CMakeFiles/Nullkiller2.dir/Analyzers/ObjectClusterizer.cpp.o
+[463/926] Building CXX object AI/Nullkiller2/CMakeFiles/Nullkiller2.dir/Behaviors/CaptureObjectsBehavior.cpp.o
+[464/926] Building CXX object AI/Nullkiller2/CMakeFiles/Nullkiller2.dir/Behaviors/DefenceBehavior.cpp.o
+[465/926] Building CXX object AI/Nullkiller2/CMakeFiles/Nullkiller2.dir/Behaviors/StartupBehavior.cpp.o
+[466/926] Building CXX object AI/Nullkiller2/CMakeFiles/Nullkiller2.dir/Behaviors/GatherArmyBehavior.cpp.o
+[467/926] Building CXX object AI/Nullkiller2/CMakeFiles/Nullkiller2.dir/Behaviors/BuildingBehavior.cpp.o
+[468/926] Building CXX object AI/Nullkiller2/CMakeFiles/Nullkiller2.dir/Behaviors/StayAtTownBehavior.cpp.o
+[469/926] Building CXX object AI/Nullkiller2/CMakeFiles/Nullkiller2.dir/Helpers/ArmyFormation.cpp.o
+[470/926] Building CXX object AI/Nullkiller2/CMakeFiles/Nullkiller2.dir/Behaviors/ExplorationBehavior.cpp.o
+[471/926] Linking CXX static library bin/libvcmi.a
+[472/926] Building CXX object AI/Nullkiller2/CMakeFiles/Nullkiller2.dir/Behaviors/ClusterBehavior.cpp.o
+[473/926] Building CXX object AI/Nullkiller/CMakeFiles/Nullkiller.dir/Pathfinding/AIPathfinderConfig.cpp.o
+[474/926] Building CXX object AI/Nullkiller2/CMakeFiles/Nullkiller2.dir/Helpers/ExplorationHelper.cpp.o
+[475/926] Building CXX object AI/Nullkiller/CMakeFiles/Nullkiller.dir/Pathfinding/Actors.cpp.o
+[476/926] Building CXX object AI/Nullkiller/CMakeFiles/Nullkiller.dir/Pathfinding/AIPathfinder.cpp.o
+[477/926] Building CXX object AI/Nullkiller/CMakeFiles/Nullkiller.dir/Pathfinding/Actions/SpecialAction.cpp.o
+[478/926] Building CXX object AI/Nullkiller2/CMakeFiles/Nullkiller2.dir/AIGateway.cpp.o
+[479/926] Building CXX object AI/Nullkiller/CMakeFiles/Nullkiller.dir/Pathfinding/Actions/BattleAction.cpp.o
+[480/926] Building CXX object AI/Nullkiller/CMakeFiles/Nullkiller.dir/Pathfinding/AINodeStorage.cpp.o
+[481/926] Building CXX object AI/Nullkiller/CMakeFiles/Nullkiller.dir/Pathfinding/Actions/QuestAction.cpp.o
+[482/926] Building CXX object AI/Nullkiller/CMakeFiles/Nullkiller.dir/Pathfinding/Actions/BuyArmyAction.cpp.o
+[483/926] Building CXX object AI/Nullkiller/CMakeFiles/Nullkiller.dir/Pathfinding/Actions/BoatActions.cpp.o
+[484/926] Building CXX object AI/Nullkiller/CMakeFiles/Nullkiller.dir/Pathfinding/Actions/WhirlpoolAction.cpp.o
+[485/926] Building CXX object AI/Nullkiller/CMakeFiles/Nullkiller.dir/Pathfinding/Actions/TownPortalAction.cpp.o
+[486/926] Building CXX object AI/Nullkiller/CMakeFiles/Nullkiller.dir/Pathfinding/Rules/AIMovementToDestinationRule.cpp.o
+[487/926] Building CXX object AI/Nullkiller/CMakeFiles/Nullkiller.dir/Pathfinding/Actions/AdventureSpellCastMovementActions.cpp.o
+[488/926] Building CXX object AI/Nullkiller/CMakeFiles/Nullkiller.dir/Pathfinding/Rules/AIMovementAfterDestinationRule.cpp.o
+[489/926] Building CXX object AI/Nullkiller/CMakeFiles/Nullkiller.dir/Pathfinding/Rules/AIPreviousNodeRule.cpp.o
+[490/926] Building CXX object AI/Nullkiller/CMakeFiles/Nullkiller.dir/Pathfinding/Rules/AILayerTransitionRule.cpp.o
+[491/926] Building CXX object AI/Nullkiller/CMakeFiles/Nullkiller.dir/Pathfinding/ObjectGraph.cpp.o
+[492/926] Building CXX object AI/Nullkiller/CMakeFiles/Nullkiller.dir/Pathfinding/GraphPaths.cpp.o
+[493/926] Building CXX object AI/Nullkiller/CMakeFiles/Nullkiller.dir/Engine/Settings.cpp.o
+[494/926] Building CXX object AI/Nullkiller/CMakeFiles/Nullkiller.dir/Pathfinding/ObjectGraphCalculator.cpp.o
+[495/926] Building CXX object AI/Nullkiller/CMakeFiles/Nullkiller.dir/Analyzers/ArmyManager.cpp.o
+[496/926] Building CXX object AI/Nullkiller/CMakeFiles/Nullkiller.dir/AIUtility.cpp.o
+[497/926] Building CXX object AI/Nullkiller/CMakeFiles/Nullkiller.dir/Analyzers/HeroManager.cpp.o
+[498/926] Building CXX object AI/Nullkiller/CMakeFiles/Nullkiller.dir/Engine/FuzzyEngines.cpp.o
+[499/926] Building CXX object AI/Nullkiller/CMakeFiles/Nullkiller.dir/Engine/AIMemory.cpp.o
+[500/926] Building CXX object AI/Nullkiller/CMakeFiles/Nullkiller.dir/Engine/FuzzyHelper.cpp.o
+[501/926] Building CXX object AI/Nullkiller/CMakeFiles/Nullkiller.dir/Goals/AbstractGoal.cpp.o
+[502/926] Building CXX object AI/Nullkiller/CMakeFiles/Nullkiller.dir/Goals/Composition.cpp.o
+[503/926] Building CXX object AI/Nullkiller/CMakeFiles/Nullkiller.dir/Goals/BuildThis.cpp.o
+[504/926] Building CXX object AI/Nullkiller/CMakeFiles/Nullkiller.dir/Goals/DismissHero.cpp.o
+[505/926] Building CXX object AI/Nullkiller/CMakeFiles/Nullkiller.dir/Goals/BuildBoat.cpp.o
+[506/926] Building CXX object AI/Nullkiller/CMakeFiles/Nullkiller.dir/Goals/SaveResources.cpp.o
+[507/926] Building CXX object AI/Nullkiller/CMakeFiles/Nullkiller.dir/Goals/AdventureSpellCast.cpp.o
+[508/926] Building CXX object AI/Nullkiller/CMakeFiles/Nullkiller.dir/Goals/BuyArmy.cpp.o
+[509/926] Building CXX object AI/Nullkiller/CMakeFiles/Nullkiller.dir/Goals/Trade.cpp.o
+[510/926] Building CXX object AI/Nullkiller/CMakeFiles/Nullkiller.dir/Goals/CaptureObject.cpp.o
+[511/926] Building CXX object AI/Nullkiller/CMakeFiles/Nullkiller.dir/Goals/DigAtTile.cpp.o
+[512/926] Building CXX object AI/Nullkiller/CMakeFiles/Nullkiller.dir/Goals/RecruitHero.cpp.o
+[513/926] Building CXX object AI/Nullkiller/CMakeFiles/Nullkiller.dir/Goals/ExecuteHeroChain.cpp.o
+[514/926] Building CXX object AI/Nullkiller/CMakeFiles/Nullkiller.dir/Goals/ExchangeSwapTownHeroes.cpp.o
+[515/926] Building CXX object AI/Nullkiller/CMakeFiles/Nullkiller.dir/Goals/ExploreNeighbourTile.cpp.o
+[516/926] Building CXX object AI/Nullkiller/CMakeFiles/Nullkiller.dir/Goals/CompleteQuest.cpp.o
+[517/926] Building CXX object AI/Nullkiller/CMakeFiles/Nullkiller.dir/Markers/ArmyUpgrade.cpp.o
+[518/926] Building CXX object AI/Nullkiller/CMakeFiles/Nullkiller.dir/Goals/StayAtTown.cpp.o
+[519/926] Building CXX object AI/Nullkiller/CMakeFiles/Nullkiller.dir/Markers/HeroExchange.cpp.o
+[520/926] Building CXX object AI/Nullkiller/CMakeFiles/Nullkiller.dir/Markers/UnlockCluster.cpp.o
+[521/926] Building CXX object AI/Nullkiller/CMakeFiles/Nullkiller.dir/Markers/DefendTown.cpp.o
+[522/926] Building CXX object AI/Nullkiller/CMakeFiles/Nullkiller.dir/Markers/ExplorationPoint.cpp.o
+[523/926] Building CXX object AI/Nullkiller/CMakeFiles/Nullkiller.dir/Engine/DeepDecomposer.cpp.o
+[524/926] Building CXX object AI/Nullkiller/CMakeFiles/Nullkiller.dir/Engine/Nullkiller.cpp.o
+[525/926] Building CXX object AI/Nullkiller/CMakeFiles/Nullkiller.dir/Analyzers/BuildAnalyzer.cpp.o
+[526/926] Building CXX object AI/Nullkiller/CMakeFiles/Nullkiller.dir/Behaviors/CaptureObjectsBehavior.cpp.o
+[527/926] Building CXX object AI/Nullkiller/CMakeFiles/Nullkiller.dir/Analyzers/DangerHitMapAnalyzer.cpp.o
+[528/926] Building CXX object AI/Nullkiller/CMakeFiles/Nullkiller.dir/Engine/PriorityEvaluator.cpp.o
+[529/926] Building CXX object AI/Nullkiller/CMakeFiles/Nullkiller.dir/Analyzers/ObjectClusterizer.cpp.o
+[530/926] Building CXX object AI/Nullkiller/CMakeFiles/Nullkiller.dir/Behaviors/RecruitHeroBehavior.cpp.o
+[531/926] Building CXX object AI/Nullkiller/CMakeFiles/Nullkiller.dir/Behaviors/BuyArmyBehavior.cpp.o
+[532/926] Building CXX object AI/Nullkiller/CMakeFiles/Nullkiller.dir/Behaviors/ClusterBehavior.cpp.o
+[533/926] Building CXX object AI/Nullkiller/CMakeFiles/Nullkiller.dir/Behaviors/GatherArmyBehavior.cpp.o
+[534/926] Building CXX object AI/Nullkiller/CMakeFiles/Nullkiller.dir/Behaviors/StartupBehavior.cpp.o
+[535/926] Building CXX object AI/Nullkiller/CMakeFiles/Nullkiller.dir/Behaviors/DefenceBehavior.cpp.o
+[536/926] Building CXX object AI/Nullkiller/CMakeFiles/Nullkiller.dir/Behaviors/BuildingBehavior.cpp.o
+[537/926] Linking CXX static library bin/AI/libNullkiller2.a
+[538/926] Building CXX object AI/Nullkiller/CMakeFiles/Nullkiller.dir/Behaviors/StayAtTownBehavior.cpp.o
+[539/926] Building CXX object AI/Nullkiller/CMakeFiles/Nullkiller.dir/Helpers/ArmyFormation.cpp.o
+[540/926] Building CXX object AI/Nullkiller/CMakeFiles/Nullkiller.dir/Behaviors/ExplorationBehavior.cpp.o
+[541/926] Building CXX object AI/EmptyAI/CMakeFiles/EmptyAI.dir/CEmptyAI.cpp.o
+[542/926] Building CXX object AI/BattleAI/CMakeFiles/BattleAI.dir/EnemyInfo.cpp.o
+[543/926] Building CXX object AI/BattleAI/CMakeFiles/BattleAI.dir/AttackPossibility.cpp.o
+[544/926] Building CXX object AI/Nullkiller/CMakeFiles/Nullkiller.dir/Helpers/ExplorationHelper.cpp.o
+[545/926] Building CXX object AI/BattleAI/CMakeFiles/BattleAI.dir/PossibleSpellcast.cpp.o
+[546/926] Building CXX object AI/BattleAI/CMakeFiles/BattleAI.dir/BattleAI.cpp.o
+[547/926] Building CXX object AI/BattleAI/CMakeFiles/BattleAI.dir/PotentialTargets.cpp.o
+[548/926] Building CXX object AI/BattleAI/CMakeFiles/BattleAI.dir/ThreatMap.cpp.o
+[549/926] Building CXX object AI/Nullkiller/CMakeFiles/Nullkiller.dir/AIGateway.cpp.o
+[550/926] Linking CXX static library bin/AI/libNullkiller.a
+[551/926] Linking CXX static library bin/AI/libEmptyAI.a
+[552/926] Building CXX object AI/BattleAI/CMakeFiles/BattleAI.dir/BattleEvaluator.cpp.o
+[553/926] Building CXX object AI/BattleAI/CMakeFiles/BattleAI.dir/StackWithBonuses.cpp.o
+[554/926] Building CXX object AI/BattleAI/CMakeFiles/BattleAI.dir/SpellTargetsEvaluator.cpp.o
+[555/926] Building CXX object AI/MMAI/CMakeFiles/MMAI.dir/BAI/base.cpp.o
+[556/926] Building CXX object AI/MMAI/CMakeFiles/MMAI.dir/BAI/model/ScriptedModel.cpp.o
+[557/926] Building CXX object AI/BattleAI/CMakeFiles/BattleAI.dir/BattleExchangeVariant.cpp.o
+[558/926] Linking CXX static library bin/AI/libBattleAI.a
+[559/926] Building CXX object AI/MMAI/CMakeFiles/MMAI.dir/BAI/router.cpp.o
+[560/926] Building CXX object AI/MMAI/CMakeFiles/MMAI.dir/BAI/model/NNModel.cpp.o
+[561/926] Building CXX object AI/MMAI/CMakeFiles/MMAI.dir/BAI/model/util/sampling.cpp.o
+[562/926] Building CXX object AI/MMAI/CMakeFiles/MMAI.dir/BAI/model/util/bucketing.cpp.o
+[563/926] Building CXX object AI/MMAI/CMakeFiles/MMAI.dir/BAI/model/NNModelStochastic.cpp.o
+[564/926] Building CXX object AI/MMAI/CMakeFiles/MMAI.dir/BAI/v13/action.cpp.o
+[565/926] Building CXX object AI/MMAI/CMakeFiles/MMAI.dir/BAI/v13/global_stats.cpp.o
+[566/926] Building CXX object AI/MMAI/CMakeFiles/MMAI.dir/BAI/v13/encoder.cpp.o
+[567/926] Building CXX object AI/MMAI/CMakeFiles/MMAI.dir/BAI/v13/player_stats.cpp.o
+[568/926] Building CXX object AI/MMAI/CMakeFiles/MMAI.dir/BAI/v13/hex.cpp.o
+[569/926] Building CXX object AI/MMAI/CMakeFiles/MMAI.dir/BAI/v13/BAI.cpp.o
+[570/926] Building CXX object AI/MMAI/CMakeFiles/MMAI.dir/BAI/v13/battlefield.cpp.o
+[571/926] cd /home/runner/work/vcmi-modifier-patches/vcmi-modifier-patches/vcmi/out/build/android-conan-ninja-release/launcher/lib/innoextract && /opt/pipx/venvs/cmake/lib/python3.14/site-packages/cmake/data/bin/cmake -DINPUT=/home/runner/work/vcmi-modifier-patches/vcmi-modifier-patches/vcmi/launcher/lib/innoextract/src/release.cpp.in -DOUTPUT=/home/runner/work/vcmi-modifier-patches/vcmi-modifier-patches/vcmi/out/build/android-conan-ninja-release/launcher/lib/innoextract/release.cpp "-DVERSION_SOURCES=VERSION;/home/runner/work/vcmi-modifier-patches/vcmi-modifier-patches/vcmi/launcher/lib/innoextract/VERSION;LICENSE;/home/runner/work/vcmi-modifier-patches/vcmi-modifier-patches/vcmi/launcher/lib/innoextract/LICENSE" -DGIT_DIR=/home/runner/work/vcmi-modifier-patches/vcmi-modifier-patches/vcmi/launcher/lib/innoextract/.git -DGIT_COMMAND=/usr/bin/git -P /home/runner/work/vcmi-modifier-patches/vcmi-modifier-patches/vcmi/launcher/lib/innoextract/cmake/VersionScript.cmake && /opt/pipx/venvs/cmake/lib/python3.14/site-packages/cmake/data/bin/cmake -E touch /home/runner/work/vcmi-modifier-patches/vcmi-modifier-patches/vcmi/out/build/android-conan-ninja-release/launcher/lib/innoextract/release.cpp
+[572/926] Building CXX object AI/MMAI/CMakeFiles/MMAI.dir/BAI/v13/stack.cpp.o
+[573/926] Building CXX object vcmiqt/CMakeFiles/vcmiqt.dir/StdInc.cpp.o
+[574/926] Building CXX object AI/MMAI/CMakeFiles/MMAI.dir/BAI/v13/supplementary_data.cpp.o
+[575/926] Building CXX object AI/StupidAI/CMakeFiles/StupidAI.dir/StupidAI.cpp.o
+[576/926] Building CXX object AI/MMAI/CMakeFiles/MMAI.dir/BAI/v13/state.cpp.o
+[577/926] Building CXX object AI/MMAI/CMakeFiles/MMAI.dir/BAI/v13/render.cpp.o
+[578/926] Linking CXX static library bin/AI/libMMAI.a
+[579/926] Linking CXX static library bin/AI/libStupidAI.a
+[580/926] Building CXX object launcher/lib/innoextract/CMakeFiles/innoextract.dir/src/cli/gog.cpp.o
+[581/926] Building CXX object launcher/lib/innoextract/CMakeFiles/innoextract.dir/src/cli/goggalaxy.cpp.o
+[582/926] Building CXX object vcmiqt/CMakeFiles/vcmiqt.dir/launcherdirs.cpp.o
+[583/926] Building CXX object vcmiqt/CMakeFiles/vcmiqt.dir/jsonutils.cpp.o
+[584/926] Building CXX object launcher/lib/innoextract/CMakeFiles/innoextract.dir/src/crypto/arc4.cpp.o
+[585/926] Building CXX object launcher/lib/innoextract/CMakeFiles/innoextract.dir/src/crypto/adler32.cpp.o
+[586/926] Building CXX object launcher/lib/innoextract/CMakeFiles/innoextract.dir/src/crypto/crc32.cpp.o
+[587/926] Building CXX object launcher/lib/innoextract/CMakeFiles/innoextract.dir/src/crypto/checksum.cpp.o
+[588/926] Building CXX object launcher/lib/innoextract/CMakeFiles/innoextract.dir/src/cli/extract.cpp.o
+[589/926] Building CXX object launcher/lib/innoextract/CMakeFiles/innoextract.dir/src/crypto/hasher.cpp.o
+[590/926] Building CXX object launcher/lib/innoextract/CMakeFiles/innoextract.dir/src/crypto/md5.cpp.o
+[591/926] Building CXX object launcher/lib/innoextract/CMakeFiles/innoextract.dir/src/crypto/xchacha20.cpp.o
+[592/926] Building CXX object launcher/lib/innoextract/CMakeFiles/innoextract.dir/src/crypto/sha256.cpp.o
+[593/926] Building CXX object launcher/lib/innoextract/CMakeFiles/innoextract.dir/src/crypto/pbkdf2.cpp.o
+[594/926] Building CXX object launcher/lib/innoextract/CMakeFiles/innoextract.dir/src/crypto/sha1.cpp.o
+[595/926] Building CXX object launcher/lib/innoextract/CMakeFiles/innoextract.dir/src/cli/main.cpp.o
+[596/926] Building CXX object launcher/lib/innoextract/CMakeFiles/innoextract.dir/src/setup/data.cpp.o
+[597/926] Building CXX object launcher/lib/innoextract/CMakeFiles/innoextract.dir/src/loader/offsets.cpp.o
+[598/926] Building CXX object launcher/lib/innoextract/CMakeFiles/innoextract.dir/src/loader/exereader.cpp.o
+[599/926] Building CXX object launcher/lib/innoextract/CMakeFiles/innoextract.dir/src/setup/directory.cpp.o
+[600/926] Building CXX object launcher/lib/innoextract/CMakeFiles/innoextract.dir/src/setup/expression.cpp.o
+[601/926] Building CXX object launcher/lib/innoextract/CMakeFiles/innoextract.dir/src/setup/component.cpp.o
+[602/926] Building CXX object launcher/lib/innoextract/CMakeFiles/innoextract.dir/src/setup/delete.cpp.o
+[603/926] Building CXX object launcher/lib/innoextract/CMakeFiles/innoextract.dir/src/setup/filename.cpp.o
+[604/926] Building CXX object launcher/lib/innoextract/CMakeFiles/innoextract.dir/src/setup/file.cpp.o
+[605/926] Building CXX object launcher/lib/innoextract/CMakeFiles/innoextract.dir/src/setup/icon.cpp.o
+[606/926] Building CXX object launcher/lib/innoextract/CMakeFiles/innoextract.dir/src/setup/header.cpp.o
+[607/926] Building CXX object launcher/lib/innoextract/CMakeFiles/innoextract.dir/src/setup/item.cpp.o
+[608/926] Building CXX object launcher/lib/innoextract/CMakeFiles/innoextract.dir/src/setup/ini.cpp.o
+[609/926] Building CXX object launcher/lib/innoextract/CMakeFiles/innoextract.dir/src/setup/language.cpp.o
+[610/926] Building CXX object launcher/lib/innoextract/CMakeFiles/innoextract.dir/src/setup/permission.cpp.o
+[611/926] Building CXX object launcher/lib/innoextract/CMakeFiles/innoextract.dir/src/setup/info.cpp.o
+[612/926] Building CXX object launcher/lib/innoextract/CMakeFiles/innoextract.dir/src/setup/registry.cpp.o
+[613/926] Building CXX object launcher/lib/innoextract/CMakeFiles/innoextract.dir/src/setup/message.cpp.o
+[614/926] Building CXX object launcher/lib/innoextract/CMakeFiles/innoextract.dir/src/setup/type.cpp.o
+[615/926] Building CXX object launcher/lib/innoextract/CMakeFiles/innoextract.dir/src/setup/task.cpp.o
+[616/926] Building CXX object launcher/lib/innoextract/CMakeFiles/innoextract.dir/src/setup/run.cpp.o
+[617/926] Building CXX object launcher/lib/innoextract/CMakeFiles/innoextract.dir/src/setup/windows.cpp.o
+[618/926] Building CXX object launcher/lib/innoextract/CMakeFiles/innoextract.dir/src/setup/version.cpp.o
+[619/926] Building CXX object launcher/lib/innoextract/CMakeFiles/innoextract.dir/src/stream/lzma.cpp.o
+[620/926] Building CXX object launcher/lib/innoextract/CMakeFiles/innoextract.dir/src/stream/file.cpp.o
+[621/926] Building CXX object launcher/lib/innoextract/CMakeFiles/innoextract.dir/src/stream/slice.cpp.o
+[622/926] Building CXX object launcher/lib/innoextract/CMakeFiles/innoextract.dir/src/stream/block.cpp.o
+[623/926] Building CXX object launcher/lib/innoextract/CMakeFiles/innoextract.dir/src/util/console.cpp.o
+[624/926] Building CXX object launcher/lib/innoextract/CMakeFiles/innoextract.dir/src/stream/chunk.cpp.o
+[625/926] Building CXX object launcher/lib/innoextract/CMakeFiles/innoextract.dir/release.cpp.o
+[626/926] Linking CXX static library bin/libvcmiqt.a
+[627/926] Building CXX object launcher/lib/innoextract/CMakeFiles/innoextract.dir/src/util/process.cpp.o
+[628/926] Building CXX object launcher/lib/innoextract/CMakeFiles/innoextract.dir/src/util/encoding.cpp.o
+[629/926] Building CXX object launcher/lib/innoextract/CMakeFiles/innoextract.dir/src/util/log.cpp.o
+[630/926] Building CXX object launcher/lib/innoextract/CMakeFiles/innoextract.dir/src/util/load.cpp.o
+[631/926] Building CXX object launcher/lib/innoextract/CMakeFiles/innoextract.dir/src/util/time.cpp.o
+[632/926] Linking CXX static library launcher/lib/innoextract/libinnoextract.a
+[633/926] Building CXX object server/CMakeFiles/vcmiservercommon.dir/StdInc.cpp.o
+[634/926] Building CXX object server/CMakeFiles/vcmiservercommon.dir/battles/BattleProcessor.cpp.o
+[635/926] Automatic MOC and UIC for target vcmilauncher
+[636/926] Building CXX object server/CMakeFiles/vcmiservercommon.dir/battles/BattleFlowProcessor.cpp.o
+[637/926] Building CXX object server/CMakeFiles/vcmiservercommon.dir/queries/BattleQueries.cpp.o
+[638/926] Building CXX object server/CMakeFiles/vcmiservercommon.dir/battles/BattleResultProcessor.cpp.o
+[639/926] Building CXX object server/CMakeFiles/vcmiservercommon.dir/queries/CQuery.cpp.o
+[640/926] Building CXX object server/CMakeFiles/vcmiservercommon.dir/battles/BattleActionProcessor.cpp.o
+[641/926] Building CXX object server/CMakeFiles/vcmiservercommon.dir/queries/VisitQueries.cpp.o
+[642/926] Building CXX object server/CMakeFiles/vcmiservercommon.dir/queries/MapQueries.cpp.o
+[643/926] Building CXX object server/CMakeFiles/vcmiservercommon.dir/queries/QueriesProcessor.cpp.o
+[644/926] Building CXX object server/CMakeFiles/vcmiservercommon.dir/processors/HeroPoolProcessor.cpp.o
+[645/926] Building CXX object server/CMakeFiles/vcmiservercommon.dir/processors/NewTurnProcessor.cpp.o
+[646/926] Building CXX object server/CMakeFiles/vcmiservercommon.dir/processors/TurnOrderProcessor.cpp.o
+[647/926] Building CXX object server/CMakeFiles/vcmiservercommon.dir/ServerSpellCastEnvironment.cpp.o
+[648/926] Building CXX object server/CMakeFiles/vcmiservercommon.dir/GlobalLobbyProcessor.cpp.o
+[649/926] Building CXX object server/CMakeFiles/vcmiservercommon.dir/processors/PlayerMessageProcessor.cpp.o
+[650/926] Generating translation/belarusian.qm
+Updating 'translation/belarusian.qm'...
+    Generated 377 translation(s) (1 finished and 376 unfinished)
+    Ignored 36 untranslated source text(s)
+[651/926] Generating translation/bulgarian.qm
+Updating 'translation/bulgarian.qm'...
+    Generated 377 translation(s) (1 finished and 376 unfinished)
+    Ignored 36 untranslated source text(s)
+[652/926] Generating translation/chinese.qm
+Updating 'translation/chinese.qm'...
+    Generated 413 translation(s) (413 finished and 0 unfinished)
+[653/926] Generating translation/czech.qm
+Updating 'translation/czech.qm'...
+    Generated 413 translation(s) (413 finished and 0 unfinished)
+[654/926] Generating translation/dutch.qm
+Updating 'translation/dutch.qm'...
+    Generated 381 translation(s) (1 finished and 380 unfinished)
+    Ignored 32 untranslated source text(s)
+[655/926] Generating translation/filipino.qm
+Updating 'translation/filipino.qm'...
+Removed plural forms as the target language has less forms.
+If this sounds wrong, possibly the target language is not set or recognized.
+    Generated 381 translation(s) (1 finished and 380 unfinished)
+    Ignored 32 untranslated source text(s)
+[656/926] Generating translation/finnish.qm
+Updating 'translation/finnish.qm'...
+    Generated 377 translation(s) (1 finished and 376 unfinished)
+    Ignored 36 untranslated source text(s)
+[657/926] Generating translation/french.qm
+Updating 'translation/french.qm'...
+    Generated 381 translation(s) (375 finished and 6 unfinished)
+    Ignored 32 untranslated source text(s)
+[658/926] Generating translation/german.qm
+Updating 'translation/german.qm'...
+    Generated 413 translation(s) (413 finished and 0 unfinished)
+[659/926] Generating translation/greek.qm
+Updating 'translation/greek.qm'...
+    Generated 377 translation(s) (1 finished and 376 unfinished)
+    Ignored 36 untranslated source text(s)
+[660/926] Generating translation/hungarian.qm
+Updating 'translation/hungarian.qm'...
+    Generated 376 translation(s) (319 finished and 57 unfinished)
+    Ignored 37 untranslated source text(s)
+[661/926] Generating translation/italian.qm
+Updating 'translation/italian.qm'...
+    Generated 377 translation(s) (319 finished and 58 unfinished)
+    Ignored 36 untranslated source text(s)
+[662/926] Generating translation/japanese.qm
+Updating 'translation/japanese.qm'...
+    Generated 413 translation(s) (362 finished and 51 unfinished)
+[663/926] Generating translation/korean.qm
+Updating 'translation/korean.qm'...
+    Generated 372 translation(s) (1 finished and 371 unfinished)
+    Ignored 41 untranslated source text(s)
+[664/926] Generating translation/latvian.qm
+Updating 'translation/latvian.qm'...
+    Generated 381 translation(s) (1 finished and 380 unfinished)
+    Ignored 32 untranslated source text(s)
+[665/926] Generating translation/norwegian.qm
+Updating 'translation/norwegian.qm'...
+    Generated 377 translation(s) (1 finished and 376 unfinished)
+    Ignored 36 untranslated source text(s)
+[666/926] Generating translation/polish.qm
+Updating 'translation/polish.qm'...
+    Generated 413 translation(s) (412 finished and 1 unfinished)
+[667/926] Generating translation/portuguese.qm
+Updating 'translation/portuguese.qm'...
+    Generated 377 translation(s) (341 finished and 36 unfinished)
+    Ignored 36 untranslated source text(s)
+[668/926] Generating translation/romanian.qm
+Updating 'translation/romanian.qm'...
+    Generated 377 translation(s) (349 finished and 28 unfinished)
+    Ignored 36 untranslated source text(s)
+[669/926] Generating translation/russian.qm
+Updating 'translation/russian.qm'...
+    Generated 377 translation(s) (0 finished and 377 unfinished)
+    Ignored 36 untranslated source text(s)
+[670/926] Generating translation/serbian.qm
+Updating 'translation/serbian.qm'...
+    Generated 381 translation(s) (2 finished and 379 unfinished)
+    Ignored 32 untranslated source text(s)
+[671/926] Generating translation/spanish.qm
+Updating 'translation/spanish.qm'...
+    Generated 413 translation(s) (413 finished and 0 unfinished)
+[672/926] Generating translation/swedish.qm
+Updating 'translation/swedish.qm'...
+    Generated 413 translation(s) (413 finished and 0 unfinished)
+[673/926] Generating translation/turkish.qm
+Updating 'translation/turkish.qm'...
+    Generated 413 translation(s) (413 finished and 0 unfinished)
+[674/926] Generating translation/ukrainian.qm
+Updating 'translation/ukrainian.qm'...
+    Generated 413 translation(s) (413 finished and 0 unfinished)
+[675/926] Generating translation/vietnamese.qm
+Updating 'translation/vietnamese.qm'...
+    Generated 374 translation(s) (274 finished and 100 unfinished)
+    Ignored 39 untranslated source text(s)
+[676/926] Automatic RCC for resources.qrc
+[677/926] Automatic RCC for translations.qrc
+[678/926] Automatic RCC for config.qrc
+[679/926] Automatic RCC for Mods.qrc
+[680/926] Building CXX object server/CMakeFiles/vcmiservercommon.dir/TurnTimerHandler.cpp.o
+[681/926] Building CXX object server/CMakeFiles/vcmiservercommon.dir/NetPacksServer.cpp.o
+[682/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/StdInc.cpp.o
+[683/926] Building CXX object server/CMakeFiles/vcmiservercommon.dir/NetPacksLobbyServer.cpp.o
+[684/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/adventureMap/AdventureMapInterface.cpp.o
+[685/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/adventureMap/AdventureMapWidget.cpp.o
+[686/926] Building CXX object server/CMakeFiles/vcmiservercommon.dir/CVCMIServer.cpp.o
+[687/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/adventureMap/CInGameConsole.cpp.o
+[688/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/adventureMap/AdventureMapShortcuts.cpp.o
+[689/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/adventureMap/AdventureOptions.cpp.o
+[690/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/adventureMap/CMinimap.cpp.o
+[691/926] Building CXX object server/CMakeFiles/vcmiservercommon.dir/CGameHandler.cpp.o
+[692/926] Linking CXX static library bin/libvcmiservercommon.a
+[693/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/adventureMap/CInfoBar.cpp.o
+[694/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/adventureMap/CList.cpp.o
+[695/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/adventureMap/MapAudioPlayer.cpp.o
+[696/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/adventureMap/CResDataBar.cpp.o
+[697/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/adventureMap/TurnTimerWidget.cpp.o
+[698/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/battle/BattleConsole.cpp.o
+[699/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/battle/BattleEffectsController.cpp.o
+[700/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/battle/BattleAnimationClasses.cpp.o
+[701/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/battle/BattleActionsController.cpp.o
+[702/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/battle/BattleFieldController.cpp.o
+[703/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/battle/BattleHero.cpp.o
+[704/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/battle/BattleObstacleController.cpp.o
+[705/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/battle/BattleOverlayLogVisualizer.cpp.o
+[706/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/battle/BattleInterface.cpp.o
+[707/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/battle/BattleProjectileController.cpp.o
+[708/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/battle/BattleRenderer.cpp.o
+[709/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/battle/BattleSiegeController.cpp.o
+[710/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/battle/BattleResultWindow.cpp.o
+[711/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/battle/CreatureAnimation.cpp.o
+[712/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/battle/HeroInfoWindow.cpp.o
+[713/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/battle/BattleStacksController.cpp.o
+[714/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/battle/QuickSpellPanel.cpp.o
+[715/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/battle/StackQueue.cpp.o
+[716/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/battle/BattleWindow.cpp.o
+[717/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/eventsSDL/NotificationHandler.cpp.o
+[718/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/battle/StackInfoBasicPanel.cpp.o
+[719/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/battle/UnitActionPanel.cpp.o
+[720/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/eventsSDL/InputSourceText.cpp.o
+[721/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/eventsSDL/InputHandler.cpp.o
+[722/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/eventsSDL/InputSourceMouse.cpp.o
+[723/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/eventsSDL/InputSourceTouch.cpp.o
+[724/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/eventsSDL/InputSourceGameController.cpp.o
+[725/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/eventsSDL/InputSourceKeyboard.cpp.o
+[726/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/gui/CIntObject.cpp.o
+[727/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/gui/CursorHandler.cpp.o
+[728/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/gui/EventDispatcher.cpp.o
+[729/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/gui/EventsReceiver.cpp.o
+[730/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/gui/FramerateManager.cpp.o
+[731/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/gui/ShortcutHandler.cpp.o
+[732/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/gui/WindowHandler.cpp.o
+[733/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/lobby/CCampaignInfoScreen.cpp.o
+[734/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/gui/InterfaceObjectConfigurable.cpp.o
+[735/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/lobby/CSavingScreen.cpp.o
+[736/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/lobby/CLobbyScreen.cpp.o
+[737/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/lobby/TurnOptionsTab.cpp.o
+[738/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/lobby/BattleOnlyModeTab.cpp.o
+[739/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/lobby/CSelectionBase.cpp.o
+[740/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/lobby/CScenarioInfoScreen.cpp.o
+[741/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/lobby/ExtraOptionsTab.cpp.o
+[742/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/lobby/CBonusSelection.cpp.o
+[743/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/lobby/OptionsTabBase.cpp.o
+[744/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/lobby/OptionsTab.cpp.o
+[745/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/mainmenu/CCampaignScreen.cpp.o
+[746/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/lobby/SelectionTab.cpp.o
+[747/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/mainmenu/CPrologEpilogVideo.cpp.o
+[748/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/mainmenu/CMainMenu.cpp.o
+[749/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/mainmenu/CreditsScreen.cpp.o
+[750/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/lobby/RandomMapTab.cpp.o
+[751/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/mapView/MapRendererContext.cpp.o
+[752/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/mapView/MapRenderer.cpp.o
+[753/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/mapView/MapRendererContextState.cpp.o
+[754/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/mapView/MapView.cpp.o
+[755/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/mapView/MapViewActions.cpp.o
+[756/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/mainmenu/CHighScoreScreen.cpp.o
+[757/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/mapView/MapViewCache.cpp.o
+[758/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/mainmenu/CStatisticScreen.cpp.o
+[759/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/mapView/MapViewModel.cpp.o
+[760/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/mapView/MapOverlayLogVisualizer.cpp.o
+[761/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/mapView/MapViewController.cpp.o
+[762/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/mapView/mapHandler.cpp.o
+[763/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/media/CAudioBase.cpp.o
+[764/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/media/CMusicHandler.cpp.o
+[765/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/media/CVideoHandler.cpp.o
+[766/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/media/CSoundHandler.cpp.o
+[767/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/netlag/NetworkLagCompensator.cpp.o
+[768/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/netlag/PackRollbackGeneratorVisitor.cpp.o
+[769/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/render/CAnimation.cpp.o
+[770/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/render/CDefFile.cpp.o
+[771/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/render/CBitmapHandler.cpp.o
+[772/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/render/Canvas.cpp.o
+[773/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/render/CanvasImage.cpp.o
+[774/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/render/ColorFilter.cpp.o
+[775/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/render/Graphics.cpp.o
+[776/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/render/IFont.cpp.o
+[777/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/render/ImageLocator.cpp.o
+[778/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/render/hdEdition/HdImageLoader.cpp.o
+[779/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/render/AssetGenerator.cpp.o
+[780/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/render/Colors.cpp.o
+[781/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/render/hdEdition/DdsFormat.cpp.o
+[782/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/renderSDL/CBitmapFont.cpp.o
+[783/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/render/hdEdition/PakLoader.cpp.o
+[784/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/renderSDL/CursorSoftware.cpp.o
+[785/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/renderSDL/CTrueTypeFont.cpp.o
+[786/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/renderSDL/CursorHardware.cpp.o
+[787/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/renderSDL/FontChain.cpp.o
+[788/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/renderSDL/SDLImageScaler.cpp.o
+[789/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/renderSDL/SDLImageLoader.cpp.o
+[790/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/renderSDL/ScalableImage.cpp.o
+[791/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/renderSDL/SDLRWwrapper.cpp.o
+[792/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/renderSDL/SDLImage.cpp.o
+[793/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/renderSDL/RenderHandler.cpp.o
+[794/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/globalLobby/GlobalLobbyAddChannelWindow.cpp.o
+[795/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/renderSDL/SDL_Extensions.cpp.o
+[796/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/globalLobby/GlobalLobbyInviteWindow.cpp.o
+[797/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/renderSDL/ScreenHandler.cpp.o
+[798/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/globalLobby/GlobalLobbyClient.cpp.o
+[799/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/globalLobby/GlobalLobbyServerSetup.cpp.o
+[800/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/globalLobby/GlobalLobbyLoginWindow.cpp.o
+[801/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/globalLobby/GlobalLobbyWidget.cpp.o
+[802/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/globalLobby/GlobalLobbyRoomWindow.cpp.o
+[803/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/widgets/Buttons.cpp.o
+[804/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/globalLobby/GlobalLobbyWindow.cpp.o
+[805/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/widgets/CComponentHolder.cpp.o
+[806/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/widgets/CExchangeController.cpp.o
+[807/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/widgets/ComboBox.cpp.o
+[808/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/widgets/CreatureCostBox.cpp.o
+[809/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/widgets/CGarrisonInt.cpp.o
+[810/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/widgets/CTextInput.cpp.o
+[811/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/widgets/GraphicalPrimitiveCanvas.cpp.o
+[812/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/widgets/CComponent.cpp.o
+[813/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/widgets/ObjectLists.cpp.o
+[814/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/widgets/CViewport.cpp.o
+[815/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/widgets/Scrollable.cpp.o
+[816/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/widgets/Images.cpp.o
+[817/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/widgets/TextControls.cpp.o
+[818/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/widgets/Slider.cpp.o
+[819/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/widgets/MiscWidgets.cpp.o
+[820/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/widgets/CArtifactsOfHeroMain.cpp.o
+[821/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/widgets/CArtifactsOfHeroAltar.cpp.o
+[822/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/widgets/CArtifactsOfHeroKingdom.cpp.o
+[823/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/widgets/CArtifactsOfHeroBase.cpp.o
+[824/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/widgets/CArtifactsOfHeroBackpack.cpp.o
+[825/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/widgets/RadialMenu.cpp.o
+[826/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/widgets/CArtifactsOfHeroMarket.cpp.o
+[827/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/widgets/VideoWidget.cpp.o
+[828/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/widgets/markets/CAltarArtifacts.cpp.o
+[829/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/widgets/markets/CMarketResources.cpp.o
+[830/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/widgets/markets/CArtifactsBuying.cpp.o
+[831/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/widgets/markets/CAltarCreatures.cpp.o
+[832/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/widgets/markets/CTransferResources.cpp.o
+[833/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/widgets/markets/CArtifactsSelling.cpp.o
+[834/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/widgets/markets/CFreelancerGuild.cpp.o
+[835/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/widgets/markets/CMarketBase.cpp.o
+[836/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/widgets/markets/TradePanels.cpp.o
+[837/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/windows/CHeroOverview.cpp.o
+[838/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/windows/CStackExperienceDetailsWindow.cpp.o
+[839/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/windows/CExchangeWindow.cpp.o
+[840/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/windows/CHeroWindow.cpp.o
+[841/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/windows/CCreatureWindow.cpp.o
+[842/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/windows/CMarketWindow.cpp.o
+[843/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/windows/ModifierMenu.cpp.o
+FAILED: [code=1] client/CMakeFiles/vcmiclientcommon.dir/windows/ModifierMenu.cpp.o 
+/home/runner/.conan2/p/andro9c0a9d0845952/p/bin/toolchains/llvm/prebuilt/linux-x86_64/bin/clang++ --target=aarch64-none-linux-android21 --sysroot=/home/runner/.conan2/p/andro9c0a9d0845952/p/bin/toolchains/llvm/prebuilt/linux-x86_64/sysroot -DBOOST_ALL_DYN_LINK -DENABLE_BATTLE_AI -DENABLE_LAUNCHER -DENABLE_MMAI -DENABLE_NULLKILLER2_AI -DENABLE_NULLKILLER_AI -DENABLE_QT_TRANSLATIONS -DENABLE_SINGLE_APP_BUILD -DENABLE_STUPID_AI -DENABLE_VIDEO -DFLAC__NO_DLL -DHAVE_BZIP2 -DVCMI_LIB_NAMESPACE=VCMI -DVCMI_VERSION_MAJOR=1 -DVCMI_VERSION_MINOR=7 -DVCMI_VERSION_PATCH=5 -DVCMI_VERSION_STRING=\"1.7.5\" -I/home/runner/work/vcmi-modifier-patches/vcmi-modifier-patches/vcmi/client -I/home/runner/work/vcmi-modifier-patches/vcmi-modifier-patches/vcmi/server -I/home/runner/work/vcmi-modifier-patches/vcmi-modifier-patches/vcmi/lib -I/home/runner/work/vcmi-modifier-patches/vcmi-modifier-patches/vcmi -I/home/runner/work/vcmi-modifier-patches/vcmi-modifier-patches/vcmi/include -isystem /home/runner/.conan2/p/ffmped2d2508a05166/p/include -isystem /home/runner/.conan2/p/minize2d349f96ac79/p/include -isystem /home/runner/.conan2/p/minize2d349f96ac79/p/include/minizip -isystem /home/runner/.conan2/p/bzip2ae8b7c1ef180b/p/include -isystem /home/runner/.conan2/p/zlibae61bb722ee5b/p -isystem /home/runner/.conan2/p/boost50abb7cf9d1bf/p/include -isystem /home/runner/.conan2/p/onetb9b86a30561cc1/p/include -isystem /home/runner/.conan2/p/sdlf8d0c70b73220/p/include -isystem /home/runner/.conan2/p/sdlf8d0c70b73220/p/include/SDL2 -isystem /home/runner/.conan2/p/sdl_iefd8f4532b39f/p/include -isystem /home/runner/.conan2/p/sdl_iefd8f4532b39f/p/include/SDL2 -isystem /home/runner/.conan2/p/sdl_mb2401df075f00/p/include -isystem /home/runner/.conan2/p/sdl_mb2401df075f00/p/include/SDL2 -isystem /home/runner/.conan2/p/opusef52d9506ce3b/p/include -isystem /home/runner/.conan2/p/opusef52d9506ce3b/p/include/opus -isystem /home/runner/.conan2/p/sdl_t8a66012578580/p/include -isystem /home/runner/.conan2/p/sdl_t8a66012578580/p/include/SDL2 -isystem /home/runner/.conan2/p/libsq8a9059206d3a9/p/include -isystem /home/runner/.conan2/p/xz_ut6b6811a426591/p/include -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -Wall -Wextra -Wpointer-arith -Wuninitialized -Wmismatched-tags -Wno-unused-parameter -Wno-switch -Wno-reorder -Wno-sign-compare -Wno-varargs -Werror -Wno-error=array-bounds -O2 -g -DNDEBUG -std=c++20 -fPIC -fvisibility=hidden -fvisibility-inlines-hidden -fcolor-diagnostics -MD -MT client/CMakeFiles/vcmiclientcommon.dir/windows/ModifierMenu.cpp.o -MF client/CMakeFiles/vcmiclientcommon.dir/windows/ModifierMenu.cpp.o.d -o client/CMakeFiles/vcmiclientcommon.dir/windows/ModifierMenu.cpp.o -c /home/runner/work/vcmi-modifier-patches/vcmi-modifier-patches/vcmi/client/windows/ModifierMenu.cpp
+/home/runner/work/vcmi-modifier-patches/vcmi-modifier-patches/vcmi/client/windows/ModifierMenu.cpp:68:20: error: redefinition of 'battleId' with a different type: 'const std::string' (aka 'const basic_string<char>') vs 'BattleID'
+   68 |         const std::string battleId = std::to_string(battleID.getNum());
+      |                           ^
+/home/runner/work/vcmi-modifier-patches/vcmi-modifier-patches/vcmi/client/windows/ModifierMenu.cpp:23:54: note: previous definition is here
+   23 | ModifierMenu::ModifierMenu(bool battleMode, BattleID battleId)
+      |                                                      ^
+/home/runner/work/vcmi-modifier-patches/vcmi-modifier-patches/vcmi/client/windows/ModifierMenu.cpp:69:42: error: adding 'int32_t' (aka 'int') to a string does not append to the string [-Werror,-Wstring-plus-int]
+   69 |         quick("modWinAttacker",  "!mod battle " + battleId + " win 0");
+      |                                  ~~~~~~~~~~~~~~~^~~~~~~~~~
+/home/runner/work/vcmi-modifier-patches/vcmi-modifier-patches/vcmi/client/windows/ModifierMenu.cpp:69:42: note: use array indexing to silence this warning
+   69 |         quick("modWinAttacker",  "!mod battle " + battleId + " win 0");
+      |                                                 ^
+      |                                  &              [         ]
+/home/runner/work/vcmi-modifier-patches/vcmi-modifier-patches/vcmi/client/windows/ModifierMenu.cpp:69:53: error: invalid operands to binary expression ('const char *' and 'const char[7]')
+   69 |         quick("modWinAttacker",  "!mod battle " + battleId + " win 0");
+      |                                  ~~~~~~~~~~~~~~~~~~~~~~~~~ ^ ~~~~~~~~
+/home/runner/work/vcmi-modifier-patches/vcmi-modifier-patches/vcmi/client/windows/ModifierMenu.cpp:70:42: error: adding 'int32_t' (aka 'int') to a string does not append to the string [-Werror,-Wstring-plus-int]
+   70 |         quick("modWinDefender",  "!mod battle " + battleId + " win 1");
+      |                                  ~~~~~~~~~~~~~~~^~~~~~~~~~
+/home/runner/work/vcmi-modifier-patches/vcmi-modifier-patches/vcmi/client/windows/ModifierMenu.cpp:70:42: note: use array indexing to silence this warning
+   70 |         quick("modWinDefender",  "!mod battle " + battleId + " win 1");
+      |                                                 ^
+      |                                  &              [         ]
+/home/runner/work/vcmi-modifier-patches/vcmi-modifier-patches/vcmi/client/windows/ModifierMenu.cpp:70:53: error: invalid operands to binary expression ('const char *' and 'const char[7]')
+   70 |         quick("modWinDefender",  "!mod battle " + battleId + " win 1");
+      |                                  ~~~~~~~~~~~~~~~~~~~~~~~~~ ^ ~~~~~~~~
+/home/runner/work/vcmi-modifier-patches/vcmi-modifier-patches/vcmi/client/windows/ModifierMenu.cpp:71:42: error: adding 'int32_t' (aka 'int') to a string does not append to the string [-Werror,-Wstring-plus-int]
+   71 |         quick("modUnitSet",      "!mod battle " + battleId + " set 1 100");
+      |                                  ~~~~~~~~~~~~~~~^~~~~~~~~~
+/home/runner/work/vcmi-modifier-patches/vcmi-modifier-patches/vcmi/client/windows/ModifierMenu.cpp:71:42: note: use array indexing to silence this warning
+   71 |         quick("modUnitSet",      "!mod battle " + battleId + " set 1 100");
+      |                                                 ^
+      |                                  &              [         ]
+/home/runner/work/vcmi-modifier-patches/vcmi-modifier-patches/vcmi/client/windows/ModifierMenu.cpp:71:53: error: invalid operands to binary expression ('const char *' and 'const char[11]')
+   71 |         quick("modUnitSet",      "!mod battle " + battleId + " set 1 100");
+      |                                  ~~~~~~~~~~~~~~~~~~~~~~~~~ ^ ~~~~~~~~~~~~
+/home/runner/work/vcmi-modifier-patches/vcmi-modifier-patches/vcmi/client/windows/ModifierMenu.cpp:72:42: error: adding 'int32_t' (aka 'int') to a string does not append to the string [-Werror,-Wstring-plus-int]
+   72 |         quick("modUnitReplace",  "!mod battle " + battleId + " replace 1 archangel 100");
+      |                                  ~~~~~~~~~~~~~~~^~~~~~~~~~
+/home/runner/work/vcmi-modifier-patches/vcmi-modifier-patches/vcmi/client/windows/ModifierMenu.cpp:72:42: note: use array indexing to silence this warning
+   72 |         quick("modUnitReplace",  "!mod battle " + battleId + " replace 1 archangel 100");
+      |                                                 ^
+      |                                  &              [         ]
+/home/runner/work/vcmi-modifier-patches/vcmi-modifier-patches/vcmi/client/windows/ModifierMenu.cpp:72:53: error: invalid operands to binary expression ('const char *' and 'const char[25]')
+   72 |         quick("modUnitReplace",  "!mod battle " + battleId + " replace 1 archangel 100");
+      |                                  ~~~~~~~~~~~~~~~~~~~~~~~~~ ^ ~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/runner/work/vcmi-modifier-patches/vcmi-modifier-patches/vcmi/client/windows/ModifierMenu.cpp:73:42: error: adding 'int32_t' (aka 'int') to a string does not append to the string [-Werror,-Wstring-plus-int]
+   73 |         quick("modUnitAdd",      "!mod battle " + battleId + " add 0 archangel 100 0");
+      |                                  ~~~~~~~~~~~~~~~^~~~~~~~~~
+/home/runner/work/vcmi-modifier-patches/vcmi-modifier-patches/vcmi/client/windows/ModifierMenu.cpp:73:42: note: use array indexing to silence this warning
+   73 |         quick("modUnitAdd",      "!mod battle " + battleId + " add 0 archangel 100 0");
+      |                                                 ^
+      |                                  &              [         ]
+/home/runner/work/vcmi-modifier-patches/vcmi-modifier-patches/vcmi/client/windows/ModifierMenu.cpp:73:53: error: invalid operands to binary expression ('const char *' and 'const char[23]')
+   73 |         quick("modUnitAdd",      "!mod battle " + battleId + " add 0 archangel 100 0");
+      |                                  ~~~~~~~~~~~~~~~~~~~~~~~~~ ^ ~~~~~~~~~~~~~~~~~~~~~~~~
+/home/runner/work/vcmi-modifier-patches/vcmi-modifier-patches/vcmi/client/windows/ModifierMenu.cpp:74:42: error: adding 'int32_t' (aka 'int') to a string does not append to the string [-Werror,-Wstring-plus-int]
+   74 |         quick("modUnitRemove",   "!mod battle " + battleId + " remove 1");
+      |                                  ~~~~~~~~~~~~~~~^~~~~~~~~~
+/home/runner/work/vcmi-modifier-patches/vcmi-modifier-patches/vcmi/client/windows/ModifierMenu.cpp:74:42: note: use array indexing to silence this warning
+   74 |         quick("modUnitRemove",   "!mod battle " + battleId + " remove 1");
+      |                                                 ^
+      |                                  &              [         ]
+/home/runner/work/vcmi-modifier-patches/vcmi-modifier-patches/vcmi/client/windows/ModifierMenu.cpp:74:53: error: invalid operands to binary expression ('const char *' and 'const char[10]')
+   74 |         quick("modUnitRemove",   "!mod battle " + battleId + " remove 1");
+      |                                  ~~~~~~~~~~~~~~~~~~~~~~~~~ ^ ~~~~~~~~~~~
+13 errors generated.
+[844/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/windows/CMessage.cpp.o
+[845/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/windows/CKingdomInterface.cpp.o
+[846/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/windows/CPuzzleWindow.cpp.o
+[847/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/windows/CMapOverview.cpp.o
+[848/926] Building CXX object client/CMakeFiles/vcmiclientcommon.dir/windows/CCastleInterface.cpp.o
+ninja: build stopped: subcommand failed.
