@@ -38,6 +38,7 @@
 #include "../../lib/networkPacks/BattleChanges.h"
 #include "../../lib/battle/BattleInfo.h"
 #include "../../lib/battle/Unit.h"
+#include "../../lib/battle/CUnitState.h"
 #include "../../lib/ResourceSet.h"
 #include "../../lib/mapObjects/army/CArmedInstance.h"
 #include "../battles/BattleProcessor.h"
@@ -356,9 +357,6 @@ void PlayerMessageProcessor::handleCommand(PlayerColor player, const std::string
 	if(message.empty() || message[0] != '!')
 		return;
 
-	if(!gameHandler->gameInfo().getStartInfo()->extraOptionsInfo.cheatsAllowed)
-		return;
-
 	std::vector<std::string> words;
 	boost::split(words, message, boost::is_any_of(" "));
 
@@ -387,6 +385,9 @@ void PlayerMessageProcessor::handleCommand(PlayerColor player, const std::string
 void PlayerMessageProcessor::commandMod(PlayerColor player, ObjectInstanceID currObj, const std::vector<std::string> & words)
 {
 	if(words.size() < 3)
+		return;
+
+	if(!gameHandler->gameInfo().getStartInfo()->extraOptionsInfo.cheatsAllowed)
 		return;
 
 	const auto toInt = [](const std::string & s) -> int
@@ -418,14 +419,14 @@ void PlayerMessageProcessor::commandMod(PlayerColor player, ObjectInstanceID cur
 
 	const std::string & group = words[1];
 
-	if(group == "hero" && words.size() >= 6)
+	if(group == "hero" && words.size() >= 4)
 	{
 		const CGHeroInstance * hero = resolveHero(words[2]);
 		if(!hero)
 			return;
 		const std::string & action = words[3];
 
-		if(action == "prim")
+		if(action == "prim" && words.size() >= 6)
 		{
 			PrimarySkill which = PrimarySkill::ATTACK;
 			if(words[4] == "defense") which = PrimarySkill::DEFENSE;
@@ -452,7 +453,7 @@ void PlayerMessageProcessor::commandMod(PlayerColor player, ObjectInstanceID cur
 			const MasteryLevel::Type mastery = static_cast<MasteryLevel::Type>(toInt(words[5]));
 			if(words[4] == "all")
 			{
-				for(const auto * skill : LIBRARY->skillh->objects)
+				for(const auto & skill : LIBRARY->skillh->objects)
 					gameHandler->changeSecSkill(hero, SecondarySkill(skill->getId()), mastery, ChangeValueMode::ABSOLUTE);
 			}
 			else
