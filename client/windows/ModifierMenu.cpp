@@ -10,7 +10,10 @@
 #include "StdInc.h"
 #include "ModifierMenu.h"
 
+#include <array>
+
 #include "../../lib/filesystem/ResourcePath.h"
+#include "../CServerHandler.h"
 #include "../GameChatHandler.h"
 #include "../GameEngine.h"
 #include "../GameInstance.h"
@@ -25,7 +28,7 @@ ModifierMenu::ModifierMenu(bool battleMode, BattleID battleId)
 
 	const JsonNode config(JsonPath::builtin("config/widgets/modifierMenu.json"));
 
-	addCallback("commandText", [this](const std::string & text) { currentCommand = text; });
+	addCallback("commandText", std::function<void(std::string)>([this](const std::string & text) { currentCommand = text; }));
 	addCallback("applyCommand", [this](int) { if(!currentCommand.empty()) sendCommand(currentCommand); });
 	addCallback("closeModifier", [this](int) { ENGINE->windows().popWindows(1); });
 
