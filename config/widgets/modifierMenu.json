@@ -1,0 +1,198 @@
+{
+	"items":
+	[
+		{
+			"name": "background",
+			"type": "texture",
+			"image": "DiBoxBck",
+			"rect": {"x": 0, "y": 0, "w": 600, "h": 480}
+		},
+		{
+			"type": "label",
+			"font": "big",
+			"alignment": "center",
+			"color": "yellow",
+			"text": "vcmi.modifier.title",
+			"position": {"x": 200, "y": 8}
+		},
+		{
+			"type": "button",
+			"name": "tabHero",
+			"image": "icm003",
+			"help": "vcmi.modifier.hero",
+			"callback": "openHero",
+			"position": {"x": 20, "y": 40}
+		},
+		{ "type": "label", "font": "small", "color": "white", "text": "vcmi.modifier.hero", "position": {"x": 55, "y": 47} },
+		{
+			"type": "button",
+			"name": "tabArmy",
+			"image": "icm003",
+			"help": "vcmi.modifier.army",
+			"callback": "openArmy",
+			"position": {"x": 130, "y": 40}
+		},
+		{ "type": "label", "font": "small", "color": "white", "text": "vcmi.modifier.army", "position": {"x": 165, "y": 47} },
+		{
+			"type": "button",
+			"name": "tabWorld",
+			"image": "icm003",
+			"help": "vcmi.modifier.world",
+			"callback": "openWorld",
+			"position": {"x": 240, "y": 40}
+		},
+		{ "type": "label", "font": "small", "color": "white", "text": "vcmi.modifier.world", "position": {"x": 275, "y": 47} },
+		{
+			"type": "button",
+			"name": "tabBattle",
+			"image": "icm003",
+			"help": "vcmi.modifier.battle",
+			"callback": "openBattle",
+			"position": {"x": 350, "y": 40}
+		},
+		{ "type": "label", "font": "small", "color": "white", "text": "vcmi.modifier.battle", "position": {"x": 385, "y": 47} },
+		{
+			"type": "button",
+			"name": "tabMisc",
+			"image": "icm003",
+			"help": "vcmi.modifier.misc",
+			"callback": "openMisc",
+			"position": {"x": 460, "y": 40}
+		},
+		{ "type": "label", "font": "small", "color": "white", "text": "vcmi.modifier.misc", "position": {"x": 495, "y": 47} },
+
+		{ "type": "label", "font": "small", "color": "yellow", "text": "vcmi.modifier.command", "position": {"x": 20, "y": 76} },
+		{
+			"name": "commandInput",
+			"type": "textInput",
+			"rect": {"x": 20, "y": 96, "w": 450, "h": 22},
+			"callback": "commandText"
+		},
+		{
+			"type": "button",
+			"name": "applyButton",
+			"image": "icm003",
+			"help": "vcmi.modifier.apply",
+			"callback": "applyCommand",
+			"position": {"x": 480, "y": 94}
+		},
+		{ "type": "label", "font": "small", "color": "white", "text": "vcmi.modifier.apply", "position": {"x": 515, "y": 100} },
+
+		{
+			"name": "pageHero",
+			"type": "layout",
+			"dynamic": false,
+			"position": {"x": 20, "y": 135},
+			"items": [
+				{ "name": "qHeroAtk", "type": "button", "image": "icm003", "callback": "modHeroAtk", "position": {"x": 0, "y": 0} },
+				{ "type": "label", "font": "small", "color": "white", "text": "ATK = 20", "position": {"x": 36, "y": 6} },
+				{ "name": "qHeroDef", "type": "button", "image": "icm003", "callback": "modHeroDef", "position": {"x": 190, "y": 0} },
+				{ "type": "label", "font": "small", "color": "white", "text": "DEF = 20", "position": {"x": 226, "y": 6} },
+				{ "name": "qHeroPow", "type": "button", "image": "icm003", "callback": "modHeroPow", "position": {"x": 380, "y": 0} },
+				{ "type": "label", "font": "small", "color": "white", "text": "PWR = 20", "position": {"x": 416, "y": 6} },
+				{ "name": "qHeroKnow", "type": "button", "image": "icm003", "callback": "modHeroKnow", "position": {"x": 0, "y": 40} },
+				{ "type": "label", "font": "small", "color": "white", "text": "KNOW = 20", "position": {"x": 36, "y": 46} },
+				{ "name": "qHeroExp", "type": "button", "image": "icm003", "callback": "modHeroExp", "position": {"x": 190, "y": 40} },
+				{ "type": "label", "font": "small", "color": "white", "text": "EXP +100000", "position": {"x": 226, "y": 46} },
+				{ "name": "qHeroLevel", "type": "button", "image": "icm003", "callback": "modHeroLevel", "position": {"x": 380, "y": 40} },
+				{ "type": "label", "font": "small", "color": "white", "text": "LEVEL 5", "position": {"x": 416, "y": 46} },
+				{ "name": "qHeroSkills", "type": "button", "image": "icm003", "callback": "modHeroSkills", "position": {"x": 0, "y": 80} },
+				{ "type": "label", "font": "small", "color": "white", "text": "ALL SKILLS EXPERT", "position": {"x": 36, "y": 86} },
+				{ "name": "qHeroSpells", "type": "button", "image": "icm003", "callback": "modHeroSpells", "position": {"x": 190, "y": 80} },
+				{ "type": "label", "font": "small", "color": "white", "text": "ALL SPELLS", "position": {"x": 226, "y": 86} },
+				{ "name": "qHeroMoral", "type": "button", "image": "icm003", "callback": "modHeroMorale", "position": {"x": 380, "y": 80} },
+				{ "type": "label", "font": "small", "color": "white", "text": "MAX MORALE", "position": {"x": 416, "y": 86} },
+				{ "name": "qHeroLuck", "type": "button", "image": "icm003", "callback": "modHeroLuck", "position": {"x": 0, "y": 120} },
+				{ "type": "label", "font": "small", "color": "white", "text": "MAX LUCK", "position": {"x": 36, "y": 126} },
+				{ "name": "qHeroMove", "type": "button", "image": "icm003", "callback": "modHeroMove", "position": {"x": 190, "y": 120} },
+				{ "type": "label", "font": "small", "color": "white", "text": "UNLIMITED MOVE", "position": {"x": 226, "y": 126} },
+				{ "name": "qHeroGrail", "type": "button", "image": "icm003", "callback": "modHeroGrail", "position": {"x": 380, "y": 120} },
+				{ "type": "label", "font": "small", "color": "white", "text": "GRAIL", "position": {"x": 416, "y": 126} }
+			]
+		},
+
+		{
+			"name": "pageArmy",
+			"type": "layout",
+			"dynamic": false,
+			"position": {"x": 20, "y": 135},
+			"items": [
+				{ "name": "qArmy0", "type": "button", "image": "icm003", "callback": "modArmy0", "position": {"x": 0, "y": 0} },
+				{ "type": "label", "font": "small", "color": "white", "text": "SLOT 0 = 100 ARCHANGELS", "position": {"x": 36, "y": 6} },
+				{ "name": "qArmy1", "type": "button", "image": "icm003", "callback": "modArmy1", "position": {"x": 0, "y": 40} },
+				{ "type": "label", "font": "small", "color": "white", "text": "SLOT 1 = 100 BLACK KNIGHTS", "position": {"x": 36, "y": 46} },
+				{ "name": "qArmyClear", "type": "button", "image": "icm003", "callback": "modArmyClear", "position": {"x": 0, "y": 80} },
+				{ "type": "label", "font": "small", "color": "white", "text": "CLEAR SLOT 0", "position": {"x": 36, "y": 86} }
+			]
+		},
+
+		{
+			"name": "pageWorld",
+			"type": "layout",
+			"dynamic": false,
+			"position": {"x": 20, "y": 135},
+			"items": [
+				{ "name": "qGold", "type": "button", "image": "icm003", "callback": "modGold", "position": {"x": 0, "y": 0} },
+				{ "type": "label", "font": "small", "color": "white", "text": "GOLD = 500000", "position": {"x": 36, "y": 6} },
+				{ "name": "qWood", "type": "button", "image": "icm003", "callback": "modWood", "position": {"x": 190, "y": 0} },
+				{ "type": "label", "font": "small", "color": "white", "text": "WOOD = 100", "position": {"x": 226, "y": 6} },
+				{ "name": "qReveal", "type": "button", "image": "icm003", "callback": "modReveal", "position": {"x": 0, "y": 40} },
+				{ "type": "label", "font": "small", "color": "white", "text": "REVEAL MAP", "position": {"x": 36, "y": 46} },
+				{ "name": "qPuzzle", "type": "button", "image": "icm003", "callback": "modPuzzle", "position": {"x": 190, "y": 40} },
+				{ "type": "label", "font": "small", "color": "white", "text": "REVEAL PUZZLE", "position": {"x": 226, "y": 46} }
+			]
+		},
+
+		{
+			"name": "pageBattle",
+			"type": "layout",
+			"dynamic": false,
+			"position": {"x": 20, "y": 135},
+			"items": [
+				{ "name": "qWinAttacker", "type": "button", "image": "icm003", "callback": "modWinAttacker", "position": {"x": 0, "y": 0} },
+				{ "type": "label", "font": "small", "color": "white", "text": "ATTACKER WINS", "position": {"x": 36, "y": 6} },
+				{ "name": "qWinDefender", "type": "button", "image": "icm003", "callback": "modWinDefender", "position": {"x": 190, "y": 0} },
+				{ "type": "label", "font": "small", "color": "white", "text": "DEFENDER WINS", "position": {"x": 226, "y": 6} },
+				{ "name": "qUnitSet", "type": "button", "image": "icm003", "callback": "modUnitSet", "position": {"x": 0, "y": 40} },
+				{ "type": "label", "font": "small", "color": "white", "text": "UNIT 1 = 100", "position": {"x": 36, "y": 46} },
+				{ "name": "qUnitReplace", "type": "button", "image": "icm003", "callback": "modUnitReplace", "position": {"x": 190, "y": 40} },
+				{ "type": "label", "font": "small", "color": "white", "text": "UNIT 1 = ARCHANGEL 100", "position": {"x": 226, "y": 46} },
+				{ "name": "qUnitAdd", "type": "button", "image": "icm003", "callback": "modUnitAdd", "position": {"x": 0, "y": 80} },
+				{ "type": "label", "font": "small", "color": "white", "text": "ADD 100 ARCHANGELS", "position": {"x": 36, "y": 86} },
+				{ "name": "qUnitRemove", "type": "button", "image": "icm003", "callback": "modUnitRemove", "position": {"x": 190, "y": 80} },
+				{ "type": "label", "font": "small", "color": "white", "text": "REMOVE UNIT 1", "position": {"x": 226, "y": 86} }
+			]
+		},
+
+		{
+			"name": "pageMisc",
+			"type": "layout",
+			"dynamic": false,
+			"position": {"x": 20, "y": 135},
+			"items": [
+				{ "name": "qCheatRes", "type": "button", "image": "icm003", "callback": "modCheatRes", "position": {"x": 0, "y": 0} },
+				{ "type": "label", "font": "small", "color": "white", "text": "vcmiresources 100", "position": {"x": 36, "y": 6} },
+				{ "name": "qCheatMap", "type": "button", "image": "icm003", "callback": "modCheatMap", "position": {"x": 190, "y": 0} },
+				{ "type": "label", "font": "small", "color": "white", "text": "vcmimap", "position": {"x": 226, "y": 6} },
+				{ "name": "qCheatGod", "type": "button", "image": "icm003", "callback": "modCheatGod", "position": {"x": 380, "y": 0} },
+				{ "type": "label", "font": "small", "color": "white", "text": "vcmigod", "position": {"x": 416, "y": 6} },
+				{ "name": "qCheatArmy", "type": "button", "image": "icm003", "callback": "modCheatArmy", "position": {"x": 0, "y": 40} },
+				{ "type": "label", "font": "small", "color": "white", "text": "vcmiarmy", "position": {"x": 36, "y": 46} },
+				{ "name": "qCheatExp", "type": "button", "image": "icm003", "callback": "modCheatExp", "position": {"x": 190, "y": 40} },
+				{ "type": "label", "font": "small", "color": "white", "text": "vcmiexp", "position": {"x": 226, "y": 46} },
+				{ "name": "qCheatSkills", "type": "button", "image": "icm003", "callback": "modCheatSkills", "position": {"x": 380, "y": 40} },
+				{ "type": "label", "font": "small", "color": "white", "text": "vcmiskill every 3", "position": {"x": 416, "y": 46} }
+			]
+		},
+
+		{
+			"type": "button",
+			"name": "closeButton",
+			"image": "icm003",
+			"help": "vcmi.modifier.close",
+			"callback": "closeModifier",
+			"position": {"x": 480, "y": 435}
+		},
+		{ "type": "label", "font": "small", "color": "white", "text": "vcmi.modifier.close", "position": {"x": 515, "y": 441} }
+	]
+}
