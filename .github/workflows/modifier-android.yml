@@ -81,12 +81,19 @@ jobs:
       - name: Free disk space
         run: sudo rm -rf /opt/ghc /usr/local/.ghcup /usr/share/dotnet || true
 
+      - name: Pin CMake 3.31.6
+        run: |
+          pipx install "cmake==3.31.6" --force
+          echo "$HOME/.local/bin" >> "$GITHUB_PATH"
+
       - name: Configure CMake
         working-directory: vcmi
         run: |
           set -o pipefail
+          echo "CMake: $(cmake --version | head -1)" 2>&1 | tee "$GITHUB_WORKSPACE/build.log"
           cmake --preset "$PRESET" \
-            -DANDROID_GRADLE_PROPERTIES="signingConfig=dailySigning" 2>&1 | tee "$GITHUB_WORKSPACE/build.log"
+            -DCMAKE_CXX_SCAN_FOR_MODULES=OFF \
+            -DANDROID_GRADLE_PROPERTIES="signingConfig=dailySigning" 2>&1 | tee -a "$GITHUB_WORKSPACE/build.log"
 
       - name: Build
         working-directory: vcmi
