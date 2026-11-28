@@ -66,7 +66,7 @@ AdventureMapWidget::AdventureMapWidget( std::shared_ptr<AdventureMapShortcuts> s
 	for (const auto & entry : shortcuts->getShortcuts())
 		addShortcut(entry.shortcut, entry.callback);
 
-	addCallback("modifierMenu", [this](int) { ENGINE->windows().createAndPushWindow<ModifierMenu>(false); });
+	addCallback("modifierMenu", [](int) { ENGINE->windows().createAndPushWindow<ModifierMenu>(false); });
 
 	const JsonNode config(JsonPath::builtin(pos.w < pos.h && settings["video"]["allowPortrait"].Bool() ? "config/widgets/adventureMapPortrait.json" : "config/widgets/adventureMap.json"));
 
