@@ -580,7 +580,7 @@ void PlayerMessageProcessor::commandMod(PlayerColor player, ObjectInstanceID cur
 			JsonNode data;
 			unit->acquireState()->save(data);
 			data["state"]["health"]["fullUnits"].Integer() = count - 1;
-			data["state"]["health"]["firstHPleft"].Integer() = unit->getMaxHealth();
+			data["state"]["health"]["firstHPleft"].Integer() = unit->acquireState()->getMaxHealth();
 			data["state"]["health"]["resurrected"].Integer() = 0;
 			BattleUnitsChanged pack;
 			pack.battleID = battleID;
