@@ -65,13 +65,13 @@ ModifierMenu::ModifierMenu(bool battleMode, BattleID battleId)
 	quick("modReveal",    "!mod map @ reveal");
 	quick("modPuzzle",    "!mod map @ puzzle");
 
-	const std::string battleId = std::to_string(battleID.getNum());
-	quick("modWinAttacker",  "!mod battle " + battleId + " win 0");
-	quick("modWinDefender",  "!mod battle " + battleId + " win 1");
-	quick("modUnitSet",      "!mod battle " + battleId + " set 1 100");
-	quick("modUnitReplace",  "!mod battle " + battleId + " replace 1 archangel 100");
-	quick("modUnitAdd",      "!mod battle " + battleId + " add 0 archangel 100 0");
-	quick("modUnitRemove",   "!mod battle " + battleId + " remove 1");
+	const std::string battleIdStr = std::to_string(battleID.getNum());
+	quick("modWinAttacker",  "!mod battle " + battleIdStr + " win 0");
+	quick("modWinDefender",  "!mod battle " + battleIdStr + " win 1");
+	quick("modUnitSet",      "!mod battle " + battleIdStr + " set 1 100");
+	quick("modUnitReplace",  "!mod battle " + battleIdStr + " replace 1 archangel 100");
+	quick("modUnitAdd",      "!mod battle " + battleIdStr + " add 0 archangel 100 0");
+	quick("modUnitRemove",   "!mod battle " + battleIdStr + " remove 1");
 
 	quick("modCheatRes",    "vcmiresources 100");
 	quick("modCheatMap",    "vcmimap");
